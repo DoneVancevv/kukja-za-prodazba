@@ -1,0 +1,2420 @@
+{
+ "_note": "Сите слики за сајтот. Се генерира со tools/build_images.py — не менувај рачно. in_gallery=false = чека одлука од сопственикот.",
+ "max_kb": 350,
+ "construction_photos": null,
+ "construction_photos_note": "[ПОПОЛНИ: фотографии од градбата 2022-2026 — ги нема во materijali/]",
+ "images": [
+  {
+   "file": "public/images/renders/kujna-01.webp",
+   "w": 1920,
+   "h": 1080,
+   "kb": 67,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/kujna-01.webp",
+   "thumb_kb": 8,
+   "id": "kujna-01",
+   "source": {
+    "pdf": "Проект - Јован Поп-Петров - Finalen 2025.pdf",
+    "page": 32
+   },
+   "gallery_category": "dneven",
+   "room_id": "prizemje-5",
+   "time_of_day": "day",
+   "in_gallery": true,
+   "description": "кујна со остров, мермер и даб"
+  },
+  {
+   "file": "public/images/renders/kujna-02.webp",
+   "w": 1920,
+   "h": 1080,
+   "kb": 129,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/kujna-02.webp",
+   "thumb_kb": 14,
+   "id": "kujna-02",
+   "source": {
+    "pdf": "Проект - Јован Поп-Петров - Finalen 2025.pdf",
+    "page": 33
+   },
+   "gallery_category": "dneven",
+   "room_id": "prizemje-5",
+   "time_of_day": "day",
+   "in_gallery": true,
+   "description": "кујна со остров, мермер и даб"
+  },
+  {
+   "file": "public/images/renders/kujna-03.webp",
+   "w": 1920,
+   "h": 1080,
+   "kb": 89,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/kujna-03.webp",
+   "thumb_kb": 6,
+   "id": "kujna-03",
+   "source": {
+    "pdf": "Проект - Јован Поп-Петров - Finalen 2025.pdf",
+    "page": 34
+   },
+   "gallery_category": "dneven",
+   "room_id": "prizemje-5",
+   "time_of_day": "day",
+   "in_gallery": true,
+   "description": "кујна со остров, мермер и даб"
+  },
+  {
+   "file": "public/images/renders/kujna-04.webp",
+   "w": 1920,
+   "h": 1080,
+   "kb": 97,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/kujna-04.webp",
+   "thumb_kb": 8,
+   "id": "kujna-04",
+   "source": {
+    "pdf": "Проект - Јован Поп-Петров - Finalen 2025.pdf",
+    "page": 35
+   },
+   "gallery_category": "dneven",
+   "room_id": "prizemje-5",
+   "time_of_day": "day",
+   "in_gallery": true,
+   "description": "кујна со остров, мермер и даб"
+  },
+  {
+   "file": "public/images/renders/kujna-05.webp",
+   "w": 1920,
+   "h": 1080,
+   "kb": 135,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/kujna-05.webp",
+   "thumb_kb": 16,
+   "id": "kujna-05",
+   "source": {
+    "pdf": "Проект - Јован Поп-Петров - Finalen 2025.pdf",
+    "page": 36
+   },
+   "gallery_category": "dneven",
+   "room_id": "prizemje-5",
+   "time_of_day": "day",
+   "in_gallery": true,
+   "description": "кујна со остров, мермер и даб"
+  },
+  {
+   "file": "public/images/renders/kujna-06.webp",
+   "w": 1920,
+   "h": 1080,
+   "kb": 97,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/kujna-06.webp",
+   "thumb_kb": 11,
+   "id": "kujna-06",
+   "source": {
+    "pdf": "Проект - Јован Поп-Петров - Finalen 2025.pdf",
+    "page": 37
+   },
+   "gallery_category": "dneven",
+   "room_id": "prizemje-5",
+   "time_of_day": "day",
+   "in_gallery": true,
+   "description": "кујна со остров, мермер и даб"
+  },
+  {
+   "file": "public/images/renders/trpezarija-01.webp",
+   "w": 1920,
+   "h": 1080,
+   "kb": 139,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/trpezarija-01.webp",
+   "thumb_kb": 17,
+   "id": "trpezarija-01",
+   "source": {
+    "pdf": "Проект - Јован Поп-Петров - Finalen 2025.pdf",
+    "page": 38
+   },
+   "gallery_category": "dneven",
+   "room_id": "prizemje-4",
+   "time_of_day": "day",
+   "in_gallery": true,
+   "description": "трпезарија"
+  },
+  {
+   "file": "public/images/renders/dnevna-01.webp",
+   "w": 1920,
+   "h": 1080,
+   "kb": 148,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/dnevna-01.webp",
+   "thumb_kb": 15,
+   "id": "dnevna-01",
+   "source": {
+    "pdf": "Проект - Јован Поп-Петров - Finalen 2025.pdf",
+    "page": 39
+   },
+   "gallery_category": "dneven",
+   "room_id": "prizemje-3",
+   "time_of_day": "day",
+   "in_gallery": true,
+   "description": "дневна соба со камин"
+  },
+  {
+   "file": "public/images/renders/dnevna-02.webp",
+   "w": 1920,
+   "h": 1080,
+   "kb": 216,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/dnevna-02.webp",
+   "thumb_kb": 18,
+   "id": "dnevna-02",
+   "source": {
+    "pdf": "Проект - Јован Поп-Петров - Finalen 2025.pdf",
+    "page": 40
+   },
+   "gallery_category": "dneven",
+   "room_id": "prizemje-3",
+   "time_of_day": "day",
+   "in_gallery": true,
+   "description": "дневна соба со камин"
+  },
+  {
+   "file": "public/images/renders/dnevna-03.webp",
+   "w": 1920,
+   "h": 1080,
+   "kb": 249,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/dnevna-03.webp",
+   "thumb_kb": 18,
+   "id": "dnevna-03",
+   "source": {
+    "pdf": "Проект - Јован Поп-Петров - Finalen 2025.pdf",
+    "page": 41
+   },
+   "gallery_category": "dneven",
+   "room_id": "prizemje-3",
+   "time_of_day": "day",
+   "in_gallery": true,
+   "description": "дневна соба со камин"
+  },
+  {
+   "file": "public/images/renders/dnevna-04.webp",
+   "w": 1920,
+   "h": 1080,
+   "kb": 132,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/dnevna-04.webp",
+   "thumb_kb": 14,
+   "id": "dnevna-04",
+   "source": {
+    "pdf": "Проект - Јован Поп-Петров - Finalen 2025.pdf",
+    "page": 42
+   },
+   "gallery_category": "dneven",
+   "room_id": "prizemje-3",
+   "time_of_day": "day",
+   "in_gallery": true,
+   "description": "дневна соба со камин"
+  },
+  {
+   "file": "public/images/renders/kujna-vecer-01.webp",
+   "w": 1920,
+   "h": 1080,
+   "kb": 136,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/kujna-vecer-01.webp",
+   "thumb_kb": 15,
+   "id": "kujna-vecer-01",
+   "source": {
+    "pdf": "Проект - Јован Поп-Петров - Finalen 2025.pdf",
+    "page": 43
+   },
+   "gallery_category": "dneven",
+   "room_id": "prizemje-5",
+   "time_of_day": "evening",
+   "in_gallery": true,
+   "description": "кујна, вечерно осветлување (иста камера како стр. 33 и 36)"
+  },
+  {
+   "file": "public/images/renders/kujna-vecer-02.webp",
+   "w": 1920,
+   "h": 1080,
+   "kb": 124,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/kujna-vecer-02.webp",
+   "thumb_kb": 15,
+   "id": "kujna-vecer-02",
+   "source": {
+    "pdf": "Проект - Јован Поп-Петров - Finalen 2025.pdf",
+    "page": 44
+   },
+   "gallery_category": "dneven",
+   "room_id": "prizemje-5",
+   "time_of_day": "evening",
+   "in_gallery": true,
+   "description": "кујна, вечерно осветлување (иста камера како стр. 33 и 36)"
+  },
+  {
+   "file": "public/images/renders/trpezarija-vecer-01.webp",
+   "w": 1920,
+   "h": 1080,
+   "kb": 165,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/trpezarija-vecer-01.webp",
+   "thumb_kb": 18,
+   "id": "trpezarija-vecer-01",
+   "source": {
+    "pdf": "Проект - Јован Поп-Петров - Finalen 2025.pdf",
+    "page": 45
+   },
+   "gallery_category": "dneven",
+   "room_id": "prizemje-4",
+   "time_of_day": "evening",
+   "in_gallery": true,
+   "description": "трпезарија, вечерно осветлување"
+  },
+  {
+   "file": "public/images/renders/dnevna-vecer-01.webp",
+   "w": 1920,
+   "h": 1080,
+   "kb": 213,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/dnevna-vecer-01.webp",
+   "thumb_kb": 19,
+   "id": "dnevna-vecer-01",
+   "source": {
+    "pdf": "Проект - Јован Поп-Петров - Finalen 2025.pdf",
+    "page": 46
+   },
+   "gallery_category": "dneven",
+   "room_id": "prizemje-3",
+   "time_of_day": "evening",
+   "in_gallery": true,
+   "description": "дневна соба, вечер"
+  },
+  {
+   "file": "public/images/renders/dnevna-vecer-02.webp",
+   "w": 1920,
+   "h": 1080,
+   "kb": 118,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/dnevna-vecer-02.webp",
+   "thumb_kb": 13,
+   "id": "dnevna-vecer-02",
+   "source": {
+    "pdf": "Проект - Јован Поп-Петров - Finalen 2025.pdf",
+    "page": 48
+   },
+   "gallery_category": "dneven",
+   "room_id": "prizemje-3",
+   "time_of_day": "evening",
+   "in_gallery": true,
+   "description": "дневна соба, вечер"
+  },
+  {
+   "file": "public/images/renders/rabotna-soba-01.webp",
+   "w": 1920,
+   "h": 1390,
+   "kb": 167,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/rabotna-soba-01.webp",
+   "thumb_kb": 17,
+   "id": "rabotna-soba-01",
+   "source": {
+    "pdf": "Проект - Јован Поп-Петров - Finalen 2025.pdf",
+    "page": 49
+   },
+   "gallery_category": "dneven",
+   "room_id": "prizemje-7",
+   "time_of_day": "day",
+   "in_gallery": true,
+   "description": "работна соба"
+  },
+  {
+   "file": "public/images/renders/rabotna-soba-02.webp",
+   "w": 1920,
+   "h": 1390,
+   "kb": 234,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/rabotna-soba-02.webp",
+   "thumb_kb": 12,
+   "id": "rabotna-soba-02",
+   "source": {
+    "pdf": "Проект - Јован Поп-Петров - Finalen 2025.pdf",
+    "page": 50
+   },
+   "gallery_category": "dneven",
+   "room_id": "prizemje-7",
+   "time_of_day": "day",
+   "in_gallery": true,
+   "description": "работна соба"
+  },
+  {
+   "file": "public/images/renders/rabotna-soba-03.webp",
+   "w": 1920,
+   "h": 1390,
+   "kb": 134,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/rabotna-soba-03.webp",
+   "thumb_kb": 14,
+   "id": "rabotna-soba-03",
+   "source": {
+    "pdf": "Проект - Јован Поп-Петров - Finalen 2025.pdf",
+    "page": 51
+   },
+   "gallery_category": "dneven",
+   "room_id": "prizemje-7",
+   "time_of_day": "day",
+   "in_gallery": true,
+   "description": "работна соба"
+  },
+  {
+   "file": "public/images/renders/pomoshna-prostorija-01.webp",
+   "w": 1920,
+   "h": 1118,
+   "kb": 16,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/pomoshna-prostorija-01.webp",
+   "thumb_kb": 2,
+   "id": "pomoshna-prostorija-01",
+   "source": {
+    "pdf": "Проект - Јован Поп-Петров - Finalen 2025.pdf",
+    "page": 52
+   },
+   "gallery_category": "velnes_zabava",
+   "room_id": "suteren-3",
+   "time_of_day": "day",
+   "in_gallery": true,
+   "description": "помошна просторија (празна, бела; прозорец под плафон 245/90)"
+  },
+  {
+   "file": "public/images/renders/soba-za-zabava-01.webp",
+   "w": 1920,
+   "h": 1080,
+   "kb": 148,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/soba-za-zabava-01.webp",
+   "thumb_kb": 20,
+   "id": "soba-za-zabava-01",
+   "source": {
+    "pdf": "Проект - Јован Поп-Петров - Finalen 2025.pdf",
+    "page": 53
+   },
+   "gallery_category": "velnes_zabava",
+   "room_id": "suteren-4",
+   "time_of_day": "day",
+   "in_gallery": true,
+   "description": "соба за забава: бар, ТВ, билијард"
+  },
+  {
+   "file": "public/images/renders/soba-za-zabava-02.webp",
+   "w": 1920,
+   "h": 1080,
+   "kb": 235,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/soba-za-zabava-02.webp",
+   "thumb_kb": 12,
+   "id": "soba-za-zabava-02",
+   "source": {
+    "pdf": "Проект - Јован Поп-Петров - Finalen 2025.pdf",
+    "page": 54
+   },
+   "gallery_category": "velnes_zabava",
+   "room_id": "suteren-4",
+   "time_of_day": "day",
+   "in_gallery": true,
+   "description": "соба за забава: бар, ТВ, билијард"
+  },
+  {
+   "file": "public/images/renders/soba-za-zabava-03.webp",
+   "w": 1920,
+   "h": 1080,
+   "kb": 85,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/soba-za-zabava-03.webp",
+   "thumb_kb": 13,
+   "id": "soba-za-zabava-03",
+   "source": {
+    "pdf": "Проект - Јован Поп-Петров - Finalen 2025.pdf",
+    "page": 55
+   },
+   "gallery_category": "velnes_zabava",
+   "room_id": "suteren-4",
+   "time_of_day": "day",
+   "in_gallery": true,
+   "description": "соба за забава: бар, ТВ, билијард"
+  },
+  {
+   "file": "public/images/renders/soba-za-zabava-04.webp",
+   "w": 1920,
+   "h": 1080,
+   "kb": 113,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/soba-za-zabava-04.webp",
+   "thumb_kb": 15,
+   "id": "soba-za-zabava-04",
+   "source": {
+    "pdf": "Проект - Јован Поп-Петров - Finalen 2025.pdf",
+    "page": 56
+   },
+   "gallery_category": "velnes_zabava",
+   "room_id": "suteren-4",
+   "time_of_day": "day",
+   "in_gallery": true,
+   "description": "соба за забава: бар, ТВ, билијард"
+  },
+  {
+   "file": "public/images/renders/soba-za-zabava-05.webp",
+   "w": 1920,
+   "h": 1080,
+   "kb": 83,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/soba-za-zabava-05.webp",
+   "thumb_kb": 13,
+   "id": "soba-za-zabava-05",
+   "source": {
+    "pdf": "Проект - Јован Поп-Петров - Finalen 2025.pdf",
+    "page": 57
+   },
+   "gallery_category": "velnes_zabava",
+   "room_id": "suteren-4",
+   "time_of_day": "day",
+   "in_gallery": true,
+   "description": "соба за забава: бар, ТВ, билијард"
+  },
+  {
+   "file": "public/images/renders/soba-za-zabava-vecer-01.webp",
+   "w": 1920,
+   "h": 1080,
+   "kb": 127,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/soba-za-zabava-vecer-01.webp",
+   "thumb_kb": 8,
+   "id": "soba-za-zabava-vecer-01",
+   "source": {
+    "pdf": "Проект - Јован Поп-Петров - Finalen 2025.pdf",
+    "page": 58
+   },
+   "gallery_category": "velnes_zabava",
+   "room_id": "suteren-4",
+   "time_of_day": "evening",
+   "in_gallery": true,
+   "description": "соба за забава, вечер"
+  },
+  {
+   "file": "public/images/renders/soba-za-zabava-vecer-02.webp",
+   "w": 1920,
+   "h": 1080,
+   "kb": 84,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/soba-za-zabava-vecer-02.webp",
+   "thumb_kb": 12,
+   "id": "soba-za-zabava-vecer-02",
+   "source": {
+    "pdf": "Проект - Јован Поп-Петров - Finalen 2025.pdf",
+    "page": 59
+   },
+   "gallery_category": "velnes_zabava",
+   "room_id": "suteren-4",
+   "time_of_day": "evening",
+   "in_gallery": true,
+   "description": "соба за забава, вечер"
+  },
+  {
+   "file": "public/images/renders/detska-1-01.webp",
+   "w": 1800,
+   "h": 1800,
+   "kb": 117,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/detska-1-01.webp",
+   "thumb_kb": 11,
+   "id": "detska-1-01",
+   "source": {
+    "pdf": "Проект - Јован Поп-Петров - Finalen 2025.pdf",
+    "page": 60
+   },
+   "gallery_category": "spalni",
+   "room_id": "kat-7",
+   "time_of_day": "day",
+   "in_gallery": true,
+   "description": "детска соба 7 (кревет во ниша, работна маса); по исклучување од стр. 139"
+  },
+  {
+   "file": "public/images/renders/detska-1-02.webp",
+   "w": 1800,
+   "h": 1800,
+   "kb": 132,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/detska-1-02.webp",
+   "thumb_kb": 16,
+   "id": "detska-1-02",
+   "source": {
+    "pdf": "Проект - Јован Поп-Петров - Finalen 2025.pdf",
+    "page": 61
+   },
+   "gallery_category": "spalni",
+   "room_id": "kat-7",
+   "time_of_day": "day",
+   "in_gallery": true,
+   "description": "детска соба 7 (кревет во ниша, работна маса); по исклучување од стр. 139"
+  },
+  {
+   "file": "public/images/renders/detska-1-03.webp",
+   "w": 1920,
+   "h": 1080,
+   "kb": 52,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/detska-1-03.webp",
+   "thumb_kb": 8,
+   "id": "detska-1-03",
+   "source": {
+    "pdf": "Проект - Јован Поп-Петров - Finalen 2025.pdf",
+    "page": 62
+   },
+   "gallery_category": "spalni",
+   "room_id": "kat-7",
+   "time_of_day": "day",
+   "in_gallery": true,
+   "description": "детска соба 7 (кревет во ниша, работна маса); по исклучување од стр. 139"
+  },
+  {
+   "file": "public/images/renders/detska-1-04.webp",
+   "w": 1920,
+   "h": 1080,
+   "kb": 87,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/detska-1-04.webp",
+   "thumb_kb": 8,
+   "id": "detska-1-04",
+   "source": {
+    "pdf": "Проект - Јован Поп-Петров - Finalen 2025.pdf",
+    "page": 63
+   },
+   "gallery_category": "spalni",
+   "room_id": "kat-7",
+   "time_of_day": "day",
+   "in_gallery": true,
+   "description": "детска соба 7 (кревет во ниша, работна маса); по исклучување од стр. 139"
+  },
+  {
+   "file": "public/images/renders/detska-2-01.webp",
+   "w": 1800,
+   "h": 1800,
+   "kb": 69,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/detska-2-01.webp",
+   "thumb_kb": 10,
+   "id": "detska-2-01",
+   "source": {
+    "pdf": "Проект - Јован Поп-Петров - Finalen 2025.pdf",
+    "page": 64
+   },
+   "gallery_category": "spalni",
+   "room_id": "kat-8",
+   "time_of_day": "day",
+   "in_gallery": true,
+   "description": "детска соба 8, кревет на галерија (детал стр. 139 го покажува истиот кревет со мече)"
+  },
+  {
+   "file": "public/images/renders/detska-2-02.webp",
+   "w": 1800,
+   "h": 1800,
+   "kb": 105,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/detska-2-02.webp",
+   "thumb_kb": 18,
+   "id": "detska-2-02",
+   "source": {
+    "pdf": "Проект - Јован Поп-Петров - Finalen 2025.pdf",
+    "page": 65
+   },
+   "gallery_category": "spalni",
+   "room_id": "kat-8",
+   "time_of_day": "day",
+   "in_gallery": true,
+   "description": "детска соба 8, кревет на галерија (детал стр. 139 го покажува истиот кревет со мече)"
+  },
+  {
+   "file": "public/images/renders/detska-2-03.webp",
+   "w": 1920,
+   "h": 1080,
+   "kb": 62,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/detska-2-03.webp",
+   "thumb_kb": 10,
+   "id": "detska-2-03",
+   "source": {
+    "pdf": "Проект - Јован Поп-Петров - Finalen 2025.pdf",
+    "page": 66
+   },
+   "gallery_category": "spalni",
+   "room_id": "kat-8",
+   "time_of_day": "day",
+   "in_gallery": true,
+   "description": "детска соба 8, кревет на галерија (детал стр. 139 го покажува истиот кревет со мече)"
+  },
+  {
+   "file": "public/images/renders/detska-2-04.webp",
+   "w": 1920,
+   "h": 1080,
+   "kb": 33,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/detska-2-04.webp",
+   "thumb_kb": 6,
+   "id": "detska-2-04",
+   "source": {
+    "pdf": "Проект - Јован Поп-Петров - Finalen 2025.pdf",
+    "page": 67
+   },
+   "gallery_category": "spalni",
+   "room_id": "kat-8",
+   "time_of_day": "day",
+   "in_gallery": true,
+   "description": "детска соба 8, кревет на галерија (детал стр. 139 го покажува истиот кревет со мече)"
+  },
+  {
+   "file": "public/images/renders/hodnik-01.webp",
+   "w": 1800,
+   "h": 1800,
+   "kb": 101,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/hodnik-01.webp",
+   "thumb_kb": 13,
+   "id": "hodnik-01",
+   "source": {
+    "pdf": "Проект - Јован Поп-Петров - Finalen 2025.pdf",
+    "page": 68
+   },
+   "gallery_category": "dneven",
+   "room_id": "prizemje-1",
+   "time_of_day": "day",
+   "in_gallery": true,
+   "description": "ходник (најверојатно приземје: мермерен под, поглед кон дневна/скали)"
+  },
+  {
+   "file": "public/images/renders/hodnik-02.webp",
+   "w": 1800,
+   "h": 1800,
+   "kb": 103,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/hodnik-02.webp",
+   "thumb_kb": 13,
+   "id": "hodnik-02",
+   "source": {
+    "pdf": "Проект - Јован Поп-Петров - Finalen 2025.pdf",
+    "page": 69
+   },
+   "gallery_category": "dneven",
+   "room_id": "prizemje-1",
+   "time_of_day": "day",
+   "in_gallery": true,
+   "description": "ходник (најверојатно приземје: мермерен под, поглед кон дневна/скали)"
+  },
+  {
+   "file": "public/images/renders/skali-01.webp",
+   "w": 1800,
+   "h": 1800,
+   "kb": 70,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/skali-01.webp",
+   "thumb_kb": 11,
+   "id": "skali-01",
+   "source": {
+    "pdf": "Проект - Јован Поп-Петров - Finalen 2025.pdf",
+    "page": 70
+   },
+   "gallery_category": "dneven",
+   "room_id": "prizemje-2",
+   "time_of_day": "day",
+   "in_gallery": true,
+   "description": "скалишно јадро"
+  },
+  {
+   "file": "public/images/renders/hodnik-03.webp",
+   "w": 1800,
+   "h": 1800,
+   "kb": 119,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/hodnik-03.webp",
+   "thumb_kb": 15,
+   "id": "hodnik-03",
+   "source": {
+    "pdf": "Проект - Јован Поп-Петров - Finalen 2025.pdf",
+    "page": 71
+   },
+   "gallery_category": "dneven",
+   "room_id": "prizemje-1",
+   "time_of_day": "day",
+   "in_gallery": true,
+   "description": "ходник (најверојатно приземје: мермерен под, поглед кон дневна/скали)"
+  },
+  {
+   "file": "public/images/renders/vlezen-hol-01.webp",
+   "w": 1800,
+   "h": 1800,
+   "kb": 96,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/vlezen-hol-01.webp",
+   "thumb_kb": 14,
+   "id": "vlezen-hol-01",
+   "source": {
+    "pdf": "Проект - Јован Поп-Петров - Finalen 2025.pdf",
+    "page": 72
+   },
+   "gallery_category": "dneven",
+   "room_id": "prizemje-1",
+   "time_of_day": "day",
+   "in_gallery": true,
+   "description": "влезен хол со влезна врата"
+  },
+  {
+   "file": "public/images/renders/hodnik-kat-01.webp",
+   "w": 1800,
+   "h": 1800,
+   "kb": 109,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/hodnik-kat-01.webp",
+   "thumb_kb": 13,
+   "id": "hodnik-kat-01",
+   "source": {
+    "pdf": "Проект - Јован Поп-Петров - Finalen 2025.pdf",
+    "page": 73
+   },
+   "gallery_category": "spalni",
+   "room_id": "kat-1",
+   "time_of_day": "day",
+   "in_gallery": true,
+   "description": "ходник/подест на кат (претпоставка)"
+  },
+  {
+   "file": "public/images/renders/hodnik-kat-02.webp",
+   "w": 1800,
+   "h": 1800,
+   "kb": 107,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/hodnik-kat-02.webp",
+   "thumb_kb": 13,
+   "id": "hodnik-kat-02",
+   "source": {
+    "pdf": "Проект - Јован Поп-Петров - Finalen 2025.pdf",
+    "page": 74
+   },
+   "gallery_category": "spalni",
+   "room_id": "kat-1",
+   "time_of_day": "day",
+   "in_gallery": true,
+   "description": "ходник/подест на кат (претпоставка)"
+  },
+  {
+   "file": "public/images/renders/hodnik-kat-03.webp",
+   "w": 1800,
+   "h": 1800,
+   "kb": 123,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/hodnik-kat-03.webp",
+   "thumb_kb": 17,
+   "id": "hodnik-kat-03",
+   "source": {
+    "pdf": "Проект - Јован Поп-Петров - Finalen 2025.pdf",
+    "page": 75
+   },
+   "gallery_category": "spalni",
+   "room_id": "kat-1",
+   "time_of_day": "day",
+   "in_gallery": true,
+   "description": "ходник/подест на кат (претпоставка)"
+  },
+  {
+   "file": "public/images/renders/skali-02.webp",
+   "w": 1800,
+   "h": 1800,
+   "kb": 112,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/skali-02.webp",
+   "thumb_kb": 15,
+   "id": "skali-02",
+   "source": {
+    "pdf": "Проект - Јован Поп-Петров - Finalen 2025.pdf",
+    "page": 76
+   },
+   "gallery_category": "dneven",
+   "room_id": "prizemje-2",
+   "time_of_day": "day",
+   "in_gallery": true,
+   "description": "скалишно јадро"
+  },
+  {
+   "file": "public/images/renders/hodnik-04.webp",
+   "w": 1800,
+   "h": 1800,
+   "kb": 61,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/hodnik-04.webp",
+   "thumb_kb": 7,
+   "id": "hodnik-04",
+   "source": {
+    "pdf": "Проект - Јован Поп-Петров - Finalen 2025.pdf",
+    "page": 77
+   },
+   "gallery_category": "dneven",
+   "room_id": "prizemje-1",
+   "time_of_day": "day",
+   "in_gallery": true,
+   "description": "ходник (најверојатно приземје: мермерен под, поглед кон дневна/скали)"
+  },
+  {
+   "file": "public/images/renders/hodnik-05.webp",
+   "w": 1800,
+   "h": 1800,
+   "kb": 47,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/hodnik-05.webp",
+   "thumb_kb": 5,
+   "id": "hodnik-05",
+   "source": {
+    "pdf": "Проект - Јован Поп-Петров - Finalen 2025.pdf",
+    "page": 78
+   },
+   "gallery_category": "dneven",
+   "room_id": "prizemje-1",
+   "time_of_day": "day",
+   "in_gallery": true,
+   "description": "ходник (најверојатно приземје: мермерен под, поглед кон дневна/скали)"
+  },
+  {
+   "file": "public/images/renders/soba-so-kada-01.webp",
+   "w": 1800,
+   "h": 1800,
+   "kb": 157,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/soba-so-kada-01.webp",
+   "thumb_kb": 18,
+   "id": "soba-so-kada-01",
+   "source": {
+    "pdf": "Проект - Јован Поп-Петров - Finalen 2025.pdf",
+    "page": 79
+   },
+   "gallery_category": "banji",
+   "room_id": "kat-4",
+   "time_of_day": "day",
+   "in_gallery": true,
+   "description": "просторија за када со камин (самостојна када)"
+  },
+  {
+   "file": "public/images/renders/soba-so-kada-02.webp",
+   "w": 1800,
+   "h": 1800,
+   "kb": 148,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/soba-so-kada-02.webp",
+   "thumb_kb": 11,
+   "id": "soba-so-kada-02",
+   "source": {
+    "pdf": "Проект - Јован Поп-Петров - Finalen 2025.pdf",
+    "page": 80
+   },
+   "gallery_category": "banji",
+   "room_id": "kat-4",
+   "time_of_day": "day",
+   "in_gallery": true,
+   "description": "просторија за када со камин (самостојна када)"
+  },
+  {
+   "file": "public/images/renders/soba-so-kada-03.webp",
+   "w": 1800,
+   "h": 1800,
+   "kb": 119,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/soba-so-kada-03.webp",
+   "thumb_kb": 13,
+   "id": "soba-so-kada-03",
+   "source": {
+    "pdf": "Проект - Јован Поп-Петров - Finalen 2025.pdf",
+    "page": 81
+   },
+   "gallery_category": "banji",
+   "room_id": "kat-4",
+   "time_of_day": "day",
+   "in_gallery": true,
+   "description": "просторија за када со камин (самостојна када)"
+  },
+  {
+   "file": "public/images/renders/spalna-01.webp",
+   "w": 1920,
+   "h": 1080,
+   "kb": 75,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/spalna-01.webp",
+   "thumb_kb": 11,
+   "id": "spalna-01",
+   "source": {
+    "pdf": "Проект - Јован Поп-Петров - Finalen 2025.pdf",
+    "page": 82
+   },
+   "gallery_category": "spalni",
+   "room_id": "kat-3",
+   "time_of_day": "day",
+   "in_gallery": true,
+   "description": "главна спална соба"
+  },
+  {
+   "file": "public/images/renders/spalna-02.webp",
+   "w": 1920,
+   "h": 1080,
+   "kb": 73,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/spalna-02.webp",
+   "thumb_kb": 11,
+   "id": "spalna-02",
+   "source": {
+    "pdf": "Проект - Јован Поп-Петров - Finalen 2025.pdf",
+    "page": 83
+   },
+   "gallery_category": "spalni",
+   "room_id": "kat-3",
+   "time_of_day": "day",
+   "in_gallery": true,
+   "description": "главна спална соба"
+  },
+  {
+   "file": "public/images/renders/spalna-03.webp",
+   "w": 1800,
+   "h": 1800,
+   "kb": 95,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/spalna-03.webp",
+   "thumb_kb": 13,
+   "id": "spalna-03",
+   "source": {
+    "pdf": "Проект - Јован Поп-Петров - Finalen 2025.pdf",
+    "page": 84
+   },
+   "gallery_category": "spalni",
+   "room_id": "kat-3",
+   "time_of_day": "day",
+   "in_gallery": true,
+   "description": "главна спална соба"
+  },
+  {
+   "file": "public/images/renders/spalna-04.webp",
+   "w": 1920,
+   "h": 1080,
+   "kb": 83,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/spalna-04.webp",
+   "thumb_kb": 12,
+   "id": "spalna-04",
+   "source": {
+    "pdf": "Проект - Јован Поп-Петров - Finalen 2025.pdf",
+    "page": 85
+   },
+   "gallery_category": "spalni",
+   "room_id": "kat-3",
+   "time_of_day": "day",
+   "in_gallery": true,
+   "description": "главна спална соба"
+  },
+  {
+   "file": "public/images/renders/soba-so-kada-vecer-01.webp",
+   "w": 1800,
+   "h": 1800,
+   "kb": 236,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/soba-so-kada-vecer-01.webp",
+   "thumb_kb": 19,
+   "id": "soba-so-kada-vecer-01",
+   "source": {
+    "pdf": "Проект - Јован Поп-Петров - Finalen 2025.pdf",
+    "page": 86
+   },
+   "gallery_category": "banji",
+   "room_id": "kat-4",
+   "time_of_day": "evening",
+   "in_gallery": true,
+   "description": "просторија за када, вечер"
+  },
+  {
+   "file": "public/images/renders/soba-so-kada-vecer-02.webp",
+   "w": 1800,
+   "h": 1800,
+   "kb": 158,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/soba-so-kada-vecer-02.webp",
+   "thumb_kb": 14,
+   "id": "soba-so-kada-vecer-02",
+   "source": {
+    "pdf": "Проект - Јован Поп-Петров - Finalen 2025.pdf",
+    "page": 87
+   },
+   "gallery_category": "banji",
+   "room_id": "kat-4",
+   "time_of_day": "evening",
+   "in_gallery": true,
+   "description": "просторија за када, вечер"
+  },
+  {
+   "file": "public/images/renders/spalna-vecer-01.webp",
+   "w": 1920,
+   "h": 1080,
+   "kb": 96,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/spalna-vecer-01.webp",
+   "thumb_kb": 10,
+   "id": "spalna-vecer-01",
+   "source": {
+    "pdf": "Проект - Јован Поп-Петров - Finalen 2025.pdf",
+    "page": 88
+   },
+   "gallery_category": "spalni",
+   "room_id": "kat-3",
+   "time_of_day": "evening",
+   "in_gallery": true,
+   "description": "главна спална соба, вечер"
+  },
+  {
+   "file": "public/images/renders/spalna-vecer-02.webp",
+   "w": 1920,
+   "h": 1080,
+   "kb": 82,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/spalna-vecer-02.webp",
+   "thumb_kb": 9,
+   "id": "spalna-vecer-02",
+   "source": {
+    "pdf": "Проект - Јован Поп-Петров - Finalen 2025.pdf",
+    "page": 89
+   },
+   "gallery_category": "spalni",
+   "room_id": "kat-3",
+   "time_of_day": "evening",
+   "in_gallery": true,
+   "description": "главна спална соба, вечер"
+  },
+  {
+   "file": "public/images/renders/garderober-01.webp",
+   "w": 1800,
+   "h": 1800,
+   "kb": 137,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/garderober-01.webp",
+   "thumb_kb": 23,
+   "id": "garderober-01",
+   "source": {
+    "pdf": "Проект - Јован Поп-Петров - Finalen 2025.pdf",
+    "page": 90
+   },
+   "gallery_category": "spalni",
+   "room_id": "kat-5",
+   "time_of_day": "day",
+   "in_gallery": true,
+   "description": "гардеробер (walk-in)"
+  },
+  {
+   "file": "public/images/renders/garderober-02.webp",
+   "w": 1800,
+   "h": 1800,
+   "kb": 139,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/garderober-02.webp",
+   "thumb_kb": 22,
+   "id": "garderober-02",
+   "source": {
+    "pdf": "Проект - Јован Поп-Петров - Finalen 2025.pdf",
+    "page": 91
+   },
+   "gallery_category": "spalni",
+   "room_id": "kat-5",
+   "time_of_day": "day",
+   "in_gallery": true,
+   "description": "гардеробер (walk-in)"
+  },
+  {
+   "file": "public/images/renders/sauna-01.webp",
+   "w": 1800,
+   "h": 1800,
+   "kb": 159,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/sauna-01.webp",
+   "thumb_kb": 14,
+   "id": "sauna-01",
+   "source": {
+    "pdf": "Проект - Јован Поп-Петров - Finalen 2025.pdf",
+    "page": 92
+   },
+   "gallery_category": "velnes_zabava",
+   "room_id": "suteren-6",
+   "time_of_day": "day",
+   "in_gallery": true,
+   "description": "сауна и предпростор"
+  },
+  {
+   "file": "public/images/renders/sauna-02.webp",
+   "w": 1800,
+   "h": 1800,
+   "kb": 120,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/sauna-02.webp",
+   "thumb_kb": 11,
+   "id": "sauna-02",
+   "source": {
+    "pdf": "Проект - Јован Поп-Петров - Finalen 2025.pdf",
+    "page": 93
+   },
+   "gallery_category": "velnes_zabava",
+   "room_id": "suteren-6",
+   "time_of_day": "day",
+   "in_gallery": true,
+   "description": "сауна и предпростор"
+  },
+  {
+   "file": "public/images/renders/shpajz-01.webp",
+   "w": 1800,
+   "h": 1800,
+   "kb": 72,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/shpajz-01.webp",
+   "thumb_kb": 8,
+   "id": "shpajz-01",
+   "source": {
+    "pdf": "Проект - Јован Поп-Петров - Finalen 2025.pdf",
+    "page": 94
+   },
+   "gallery_category": "dneven",
+   "room_id": "prizemje-6",
+   "time_of_day": "day",
+   "in_gallery": true,
+   "description": "шпајз"
+  },
+  {
+   "file": "public/images/renders/utiliti-01.webp",
+   "w": 1800,
+   "h": 1800,
+   "kb": 70,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/utiliti-01.webp",
+   "thumb_kb": 9,
+   "id": "utiliti-01",
+   "source": {
+    "pdf": "Проект - Јован Поп-Петров - Finalen 2025.pdf",
+    "page": 95
+   },
+   "gallery_category": "banji",
+   "room_id": "kat-10",
+   "time_of_day": "day",
+   "in_gallery": true,
+   "description": "утилити (перална, сушара)"
+  },
+  {
+   "file": "public/images/renders/utiliti-02.webp",
+   "w": 1800,
+   "h": 1800,
+   "kb": 70,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/utiliti-02.webp",
+   "thumb_kb": 7,
+   "id": "utiliti-02",
+   "source": {
+    "pdf": "Проект - Јован Поп-Петров - Finalen 2025.pdf",
+    "page": 96
+   },
+   "gallery_category": "banji",
+   "room_id": "kat-10",
+   "time_of_day": "day",
+   "in_gallery": true,
+   "description": "утилити (перална, сушара)"
+  },
+  {
+   "file": "public/images/renders/banja-01.webp",
+   "w": 1500,
+   "h": 1500,
+   "kb": 52,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/banja-01.webp",
+   "thumb_kb": 10,
+   "id": "banja-01",
+   "source": {
+    "pdf": "Проект - Јован Поп-Петров - Finalen 2025.pdf",
+    "page": 97
+   },
+   "gallery_category": "banji",
+   "room_id": null,
+   "time_of_day": "day",
+   "in_gallery": true,
+   "description": "бањи во ист стил — не може сигурно да се одреди која (тоалет приземје / бања 6 / бања 9 на кат)"
+  },
+  {
+   "file": "public/images/renders/banja-02.webp",
+   "w": 1500,
+   "h": 1500,
+   "kb": 38,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/banja-02.webp",
+   "thumb_kb": 8,
+   "id": "banja-02",
+   "source": {
+    "pdf": "Проект - Јован Поп-Петров - Finalen 2025.pdf",
+    "page": 98
+   },
+   "gallery_category": "banji",
+   "room_id": null,
+   "time_of_day": "day",
+   "in_gallery": true,
+   "description": "бањи во ист стил — не може сигурно да се одреди која (тоалет приземје / бања 6 / бања 9 на кат)"
+  },
+  {
+   "file": "public/images/renders/banja-03.webp",
+   "w": 1500,
+   "h": 1500,
+   "kb": 58,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/banja-03.webp",
+   "thumb_kb": 12,
+   "id": "banja-03",
+   "source": {
+    "pdf": "Проект - Јован Поп-Петров - Finalen 2025.pdf",
+    "page": 99
+   },
+   "gallery_category": "banji",
+   "room_id": null,
+   "time_of_day": "day",
+   "in_gallery": true,
+   "description": "бањи во ист стил — не може сигурно да се одреди која (тоалет приземје / бања 6 / бања 9 на кат)"
+  },
+  {
+   "file": "public/images/renders/banja-04.webp",
+   "w": 1500,
+   "h": 1500,
+   "kb": 69,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/banja-04.webp",
+   "thumb_kb": 13,
+   "id": "banja-04",
+   "source": {
+    "pdf": "Проект - Јован Поп-Петров - Finalen 2025.pdf",
+    "page": 100
+   },
+   "gallery_category": "banji",
+   "room_id": null,
+   "time_of_day": "day",
+   "in_gallery": true,
+   "description": "бањи во ист стил — не може сигурно да се одреди која (тоалет приземје / бања 6 / бања 9 на кат)"
+  },
+  {
+   "file": "public/images/renders/banja-05.webp",
+   "w": 1500,
+   "h": 1500,
+   "kb": 43,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/banja-05.webp",
+   "thumb_kb": 9,
+   "id": "banja-05",
+   "source": {
+    "pdf": "Проект - Јован Поп-Петров - Finalen 2025.pdf",
+    "page": 101
+   },
+   "gallery_category": "banji",
+   "room_id": null,
+   "time_of_day": "day",
+   "in_gallery": true,
+   "description": "бањи во ист стил — не може сигурно да се одреди која (тоалет приземје / бања 6 / бања 9 на кат)"
+  },
+  {
+   "file": "public/images/renders/banja-06.webp",
+   "w": 1500,
+   "h": 1500,
+   "kb": 65,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/banja-06.webp",
+   "thumb_kb": 11,
+   "id": "banja-06",
+   "source": {
+    "pdf": "Проект - Јован Поп-Петров - Finalen 2025.pdf",
+    "page": 102
+   },
+   "gallery_category": "banji",
+   "room_id": null,
+   "time_of_day": "day",
+   "in_gallery": true,
+   "description": "бањи во ист стил — не може сигурно да се одреди која (тоалет приземје / бања 6 / бања 9 на кат)"
+  },
+  {
+   "file": "public/images/renders/banja-07.webp",
+   "w": 1500,
+   "h": 1500,
+   "kb": 33,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/banja-07.webp",
+   "thumb_kb": 7,
+   "id": "banja-07",
+   "source": {
+    "pdf": "Проект - Јован Поп-Петров - Finalen 2025.pdf",
+    "page": 103
+   },
+   "gallery_category": "banji",
+   "room_id": null,
+   "time_of_day": "day",
+   "in_gallery": true,
+   "description": "бањи во ист стил — не може сигурно да се одреди која (тоалет приземје / бања 6 / бања 9 на кат)"
+  },
+  {
+   "file": "public/images/renders/banja-08.webp",
+   "w": 1500,
+   "h": 1500,
+   "kb": 34,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/banja-08.webp",
+   "thumb_kb": 7,
+   "id": "banja-08",
+   "source": {
+    "pdf": "Проект - Јован Поп-Петров - Finalen 2025.pdf",
+    "page": 104
+   },
+   "gallery_category": "banji",
+   "room_id": null,
+   "time_of_day": "day",
+   "in_gallery": true,
+   "description": "бањи во ист стил — не може сигурно да се одреди која (тоалет приземје / бања 6 / бања 9 на кат)"
+  },
+  {
+   "file": "public/images/renders/banja-suteren-01.webp",
+   "w": 1500,
+   "h": 1500,
+   "kb": 53,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/banja-suteren-01.webp",
+   "thumb_kb": 12,
+   "id": "banja-suteren-01",
+   "source": {
+    "pdf": "Проект - Јован Поп-Петров - Finalen 2025.pdf",
+    "page": 105
+   },
+   "gallery_category": "banji",
+   "room_id": "suteren-5",
+   "time_of_day": "day",
+   "in_gallery": true,
+   "description": "бања со широк прозорец под плафон (одговара на 180/60, П=190 во сутерен)"
+  },
+  {
+   "file": "public/images/renders/fasada-den-01.webp",
+   "w": 1920,
+   "h": 1280,
+   "kb": 112,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/fasada-den-01.webp",
+   "thumb_kb": 14,
+   "id": "fasada-den-01",
+   "source": {
+    "pdf": "Проект - Јован Поп-Петров - Finalen 2025.pdf",
+    "page": 106
+   },
+   "gallery_category": "eksterier_den",
+   "room_id": "exterior",
+   "time_of_day": "day",
+   "in_gallery": true,
+   "description": "фасада, поглед: запад, од улица (челно)"
+  },
+  {
+   "file": "public/images/renders/fasada-den-02.webp",
+   "w": 1920,
+   "h": 1280,
+   "kb": 127,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/fasada-den-02.webp",
+   "thumb_kb": 16,
+   "id": "fasada-den-02",
+   "source": {
+    "pdf": "Проект - Јован Поп-Петров - Finalen 2025.pdf",
+    "page": 107
+   },
+   "gallery_category": "eksterier_den",
+   "room_id": "exterior",
+   "time_of_day": "day",
+   "in_gallery": true,
+   "description": "фасада, поглед: северозапад, од улица"
+  },
+  {
+   "file": "public/images/renders/fasada-den-03.webp",
+   "w": 1920,
+   "h": 1280,
+   "kb": 137,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/fasada-den-03.webp",
+   "thumb_kb": 17,
+   "id": "fasada-den-03",
+   "source": {
+    "pdf": "Проект - Јован Поп-Петров - Finalen 2025.pdf",
+    "page": 108
+   },
+   "gallery_category": "eksterier_den",
+   "room_id": "exterior",
+   "time_of_day": "day",
+   "in_gallery": true,
+   "description": "фасада, поглед: запад-југ, гаража одблизу"
+  },
+  {
+   "file": "public/images/renders/fasada-den-04.webp",
+   "w": 1920,
+   "h": 1280,
+   "kb": 138,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/fasada-den-04.webp",
+   "thumb_kb": 19,
+   "id": "fasada-den-04",
+   "source": {
+    "pdf": "Проект - Јован Поп-Петров - Finalen 2025.pdf",
+    "page": 109
+   },
+   "gallery_category": "eksterier_den",
+   "room_id": "exterior",
+   "time_of_day": "day",
+   "in_gallery": true,
+   "description": "фасада, поглед: југоисток, од дворот"
+  },
+  {
+   "file": "public/images/renders/fasada-den-05.webp",
+   "w": 1920,
+   "h": 1280,
+   "kb": 158,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/fasada-den-05.webp",
+   "thumb_kb": 18,
+   "id": "fasada-den-05",
+   "source": {
+    "pdf": "Проект - Јован Поп-Петров - Finalen 2025.pdf",
+    "page": 110
+   },
+   "gallery_category": "eksterier_den",
+   "room_id": "exterior",
+   "time_of_day": "day",
+   "in_gallery": true,
+   "description": "фасада, поглед: исток, кон дворот"
+  },
+  {
+   "file": "public/images/renders/fasada-den-06.webp",
+   "w": 1920,
+   "h": 1280,
+   "kb": 146,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/fasada-den-06.webp",
+   "thumb_kb": 18,
+   "id": "fasada-den-06",
+   "source": {
+    "pdf": "Проект - Јован Поп-Петров - Finalen 2025.pdf",
+    "page": 111
+   },
+   "gallery_category": "eksterier_den",
+   "room_id": "exterior",
+   "time_of_day": "day",
+   "in_gallery": true,
+   "description": "фасада, поглед: североисток"
+  },
+  {
+   "file": "public/images/renders/fasada-nok-01.webp",
+   "w": 1920,
+   "h": 1280,
+   "kb": 122,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/fasada-nok-01.webp",
+   "thumb_kb": 13,
+   "id": "fasada-nok-01",
+   "source": {
+    "pdf": "Проект - Јован Поп-Петров - Finalen 2025.pdf",
+    "page": 112
+   },
+   "gallery_category": "eksterier_nok",
+   "room_id": "exterior",
+   "time_of_day": "night",
+   "in_gallery": true,
+   "description": "фасада, поглед: запад, од улица (челно)"
+  },
+  {
+   "file": "public/images/renders/fasada-nok-02.webp",
+   "w": 1920,
+   "h": 1280,
+   "kb": 143,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/fasada-nok-02.webp",
+   "thumb_kb": 15,
+   "id": "fasada-nok-02",
+   "source": {
+    "pdf": "Проект - Јован Поп-Петров - Finalen 2025.pdf",
+    "page": 113
+   },
+   "gallery_category": "eksterier_nok",
+   "room_id": "exterior",
+   "time_of_day": "night",
+   "in_gallery": true,
+   "description": "фасада, поглед: северозапад, од улица"
+  },
+  {
+   "file": "public/images/renders/fasada-nok-03.webp",
+   "w": 1920,
+   "h": 1280,
+   "kb": 126,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/fasada-nok-03.webp",
+   "thumb_kb": 13,
+   "id": "fasada-nok-03",
+   "source": {
+    "pdf": "Проект - Јован Поп-Петров - Finalen 2025.pdf",
+    "page": 114
+   },
+   "gallery_category": "eksterier_nok",
+   "room_id": "exterior",
+   "time_of_day": "night",
+   "in_gallery": true,
+   "description": "фасада, поглед: запад-југ, гаража одблизу"
+  },
+  {
+   "file": "public/images/renders/fasada-nok-04.webp",
+   "w": 1920,
+   "h": 1280,
+   "kb": 129,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/fasada-nok-04.webp",
+   "thumb_kb": 17,
+   "id": "fasada-nok-04",
+   "source": {
+    "pdf": "Проект - Јован Поп-Петров - Finalen 2025.pdf",
+    "page": 115
+   },
+   "gallery_category": "eksterier_nok",
+   "room_id": "exterior",
+   "time_of_day": "night",
+   "in_gallery": true,
+   "description": "фасада, поглед: југоисток, од дворот"
+  },
+  {
+   "file": "public/images/renders/fasada-nok-05.webp",
+   "w": 1920,
+   "h": 1280,
+   "kb": 151,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/fasada-nok-05.webp",
+   "thumb_kb": 18,
+   "id": "fasada-nok-05",
+   "source": {
+    "pdf": "Проект - Јован Поп-Петров - Finalen 2025.pdf",
+    "page": 116
+   },
+   "gallery_category": "eksterier_nok",
+   "room_id": "exterior",
+   "time_of_day": "night",
+   "in_gallery": true,
+   "description": "фасада, поглед: исток, кон дворот"
+  },
+  {
+   "file": "public/images/renders/fasada-nok-06.webp",
+   "w": 1920,
+   "h": 1280,
+   "kb": 147,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/fasada-nok-06.webp",
+   "thumb_kb": 16,
+   "id": "fasada-nok-06",
+   "source": {
+    "pdf": "Проект - Јован Поп-Петров - Finalen 2025.pdf",
+    "page": 117
+   },
+   "gallery_category": "eksterier_nok",
+   "room_id": "exterior",
+   "time_of_day": "night",
+   "in_gallery": true,
+   "description": "фасада, поглед: североисток"
+  },
+  {
+   "file": "public/images/renders/dvor-nok-01.webp",
+   "w": 1920,
+   "h": 1280,
+   "kb": 310,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/dvor-nok-01.webp",
+   "thumb_kb": 24,
+   "id": "dvor-nok-01",
+   "source": {
+    "pdf": "Проект - Јован Поп-Петров - Finalen 2025.pdf",
+    "page": 118
+   },
+   "gallery_category": "dvor",
+   "room_id": "yard",
+   "time_of_day": "night",
+   "in_gallery": true,
+   "description": "жардиниера со маслинка и тревник, северна страна"
+  },
+  {
+   "file": "public/images/renders/dvor-nok-02.webp",
+   "w": 1920,
+   "h": 1280,
+   "kb": 261,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/dvor-nok-02.webp",
+   "thumb_kb": 24,
+   "id": "dvor-nok-02",
+   "source": {
+    "pdf": "Проект - Јован Поп-Петров - Finalen 2025.pdf",
+    "page": 119
+   },
+   "gallery_category": "dvor",
+   "room_id": "yard",
+   "time_of_day": "night",
+   "in_gallery": true,
+   "description": "лаунж со огниште на терасата"
+  },
+  {
+   "file": "public/images/renders/dvor-nok-03.webp",
+   "w": 1920,
+   "h": 1280,
+   "kb": 266,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/dvor-nok-03.webp",
+   "thumb_kb": 25,
+   "id": "dvor-nok-03",
+   "source": {
+    "pdf": "Проект - Јован Поп-Петров - Finalen 2025.pdf",
+    "page": 120
+   },
+   "gallery_category": "dvor",
+   "room_id": "yard",
+   "time_of_day": "night",
+   "in_gallery": true,
+   "description": "пергола / летниковец со трпезарија"
+  },
+  {
+   "file": "public/images/renders/dvor-nok-04.webp",
+   "w": 1920,
+   "h": 1280,
+   "kb": 214,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/dvor-nok-04.webp",
+   "thumb_kb": 23,
+   "id": "dvor-nok-04",
+   "source": {
+    "pdf": "Проект - Јован Поп-Петров - Finalen 2025.pdf",
+    "page": 121
+   },
+   "gallery_category": "dvor",
+   "room_id": "yard",
+   "time_of_day": "night",
+   "in_gallery": true,
+   "description": "лаунж со огниште, поглед кон перголата"
+  },
+  {
+   "file": "public/images/renders/dvor-nok-05.webp",
+   "w": 1920,
+   "h": 1280,
+   "kb": 344,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/dvor-nok-05.webp",
+   "thumb_kb": 30,
+   "id": "dvor-nok-05",
+   "source": {
+    "pdf": "Проект - Јован Поп-Петров - Finalen 2025.pdf",
+    "page": 122
+   },
+   "gallery_category": "dvor",
+   "room_id": "yard",
+   "time_of_day": "night",
+   "in_gallery": true,
+   "description": "пергола / летниковец"
+  },
+  {
+   "file": "public/images/renders/dvor-nok-06.webp",
+   "w": 1920,
+   "h": 1280,
+   "kb": 235,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/dvor-nok-06.webp",
+   "thumb_kb": 22,
+   "id": "dvor-nok-06",
+   "source": {
+    "pdf": "Проект - Јован Поп-Петров - Finalen 2025.pdf",
+    "page": 123
+   },
+   "gallery_category": "dvor",
+   "room_id": "yard",
+   "time_of_day": "night",
+   "in_gallery": true,
+   "description": "скали во дворот со каскадни жива ограда"
+  },
+  {
+   "file": "public/images/renders/dvor-nok-07.webp",
+   "w": 1920,
+   "h": 1280,
+   "kb": 282,
+   "q": 76,
+   "thumb": "public/images/renders/thumbs/dvor-nok-07.webp",
+   "thumb_kb": 29,
+   "id": "dvor-nok-07",
+   "source": {
+    "pdf": "Проект - Јован Поп-Петров - Finalen 2025.pdf",
+    "page": 124
+   },
+   "gallery_category": "dvor",
+   "room_id": "yard",
+   "time_of_day": "night",
+   "in_gallery": true,
+   "description": "јужен двор со палми, поглед одозгора"
+  },
+  {
+   "file": "public/images/renders/dvor-nok-08.webp",
+   "w": 1920,
+   "h": 1280,
+   "kb": 277,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/dvor-nok-08.webp",
+   "thumb_kb": 26,
+   "id": "dvor-nok-08",
+   "source": {
+    "pdf": "Проект - Јован Поп-Петров - Finalen 2025.pdf",
+    "page": 125
+   },
+   "gallery_category": "dvor",
+   "room_id": "yard",
+   "time_of_day": "night",
+   "in_gallery": true,
+   "description": "влезна порта и патека (бр. на куќа видлив на рендерот)"
+  },
+  {
+   "file": "public/images/renders/fasada-zajdisonce-01.webp",
+   "w": 1920,
+   "h": 1080,
+   "kb": 124,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/fasada-zajdisonce-01.webp",
+   "thumb_kb": 14,
+   "id": "fasada-zajdisonce-01",
+   "source": {
+    "file": "R1.jpg"
+   },
+   "gallery_category": "eksterier_den",
+   "room_id": "exterior",
+   "time_of_day": "sunset",
+   "in_gallery": true,
+   "description": "фасада, зајдисонце"
+  },
+  {
+   "file": "public/images/renders/fasada-zajdisonce-02.webp",
+   "w": 1920,
+   "h": 1080,
+   "kb": 112,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/fasada-zajdisonce-02.webp",
+   "thumb_kb": 15,
+   "id": "fasada-zajdisonce-02",
+   "source": {
+    "file": "R2.jpg"
+   },
+   "gallery_category": "eksterier_den",
+   "room_id": "exterior",
+   "time_of_day": "sunset",
+   "in_gallery": true,
+   "description": "фасада, зајдисонце"
+  },
+  {
+   "file": "public/images/renders/fasada-zajdisonce-03.webp",
+   "w": 1920,
+   "h": 1080,
+   "kb": 121,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/fasada-zajdisonce-03.webp",
+   "thumb_kb": 14,
+   "id": "fasada-zajdisonce-03",
+   "source": {
+    "file": "R3.jpg"
+   },
+   "gallery_category": "eksterier_den",
+   "room_id": "exterior",
+   "time_of_day": "sunset",
+   "in_gallery": true,
+   "description": "фасада, зајдисонце"
+  },
+  {
+   "file": "public/images/renders/dvor-zajdisonce-01.webp",
+   "w": 1920,
+   "h": 1080,
+   "kb": 225,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/dvor-zajdisonce-01.webp",
+   "thumb_kb": 22,
+   "id": "dvor-zajdisonce-01",
+   "source": {
+    "file": "R4.jpg"
+   },
+   "gallery_category": "dvor",
+   "room_id": "yard",
+   "time_of_day": "sunset",
+   "in_gallery": true,
+   "description": "двор, зајдисонце"
+  },
+  {
+   "file": "public/images/renders/dvor-zajdisonce-02.webp",
+   "w": 1920,
+   "h": 1080,
+   "kb": 189,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/dvor-zajdisonce-02.webp",
+   "thumb_kb": 21,
+   "id": "dvor-zajdisonce-02",
+   "source": {
+    "file": "R5.jpg"
+   },
+   "gallery_category": "dvor",
+   "room_id": "yard",
+   "time_of_day": "sunset",
+   "in_gallery": true,
+   "description": "двор, зајдисонце"
+  },
+  {
+   "file": "public/images/renders/dvor-zajdisonce-03.webp",
+   "w": 1920,
+   "h": 1080,
+   "kb": 220,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/dvor-zajdisonce-03.webp",
+   "thumb_kb": 22,
+   "id": "dvor-zajdisonce-03",
+   "source": {
+    "file": "R6.jpg"
+   },
+   "gallery_category": "dvor",
+   "room_id": "yard",
+   "time_of_day": "sunset",
+   "in_gallery": true,
+   "description": "двор, зајдисонце"
+  },
+  {
+   "file": "public/images/renders/dvor-zajdisonce-04.webp",
+   "w": 1920,
+   "h": 1080,
+   "kb": 159,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/dvor-zajdisonce-04.webp",
+   "thumb_kb": 19,
+   "id": "dvor-zajdisonce-04",
+   "source": {
+    "file": "R7.jpg"
+   },
+   "gallery_category": "dvor",
+   "room_id": "yard",
+   "time_of_day": "sunset",
+   "in_gallery": true,
+   "description": "двор, зајдисонце"
+  },
+  {
+   "file": "public/images/renders/fasada-foto-01.webp",
+   "w": 1536,
+   "h": 1024,
+   "kb": 118,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/fasada-foto-01.webp",
+   "thumb_kb": 17,
+   "id": "fasada-foto-01",
+   "source": {
+    "file": "predna realna.png"
+   },
+   "gallery_category": "realni_fotografii",
+   "room_id": "exterior",
+   "time_of_day": "day",
+   "in_gallery": false,
+   "description": "предна фасада — опишана како реална фотографија",
+   "note": "чека потврда од сопственикот (1536x1024 е невообичаена резолуција за фотоапарат)"
+  },
+  {
+   "file": "public/images/renders/fasada-foto-02.webp",
+   "w": 1536,
+   "h": 1024,
+   "kb": 166,
+   "q": 80,
+   "thumb": "public/images/renders/thumbs/fasada-foto-02.webp",
+   "thumb_kb": 21,
+   "id": "fasada-foto-02",
+   "source": {
+    "file": "predna realna od daleko.png"
+   },
+   "gallery_category": "realni_fotografii",
+   "room_id": "exterior",
+   "time_of_day": "day",
+   "in_gallery": false,
+   "description": "предна фасада — опишана како реална фотографија",
+   "note": "чека потврда од сопственикот (1536x1024 е невообичаена резолуција за фотоапарат)"
+  },
+  {
+   "id": "situacija",
+   "file": "public/images/plan/situacija.webp",
+   "w": 2400,
+   "h": 1697,
+   "kb": 533,
+   "q": 80,
+   "source": {
+    "pdf": "Проект верзија 5 (ФАСАДА И ДВОР).pdf",
+    "page": 22
+   },
+   "gallery_category": null,
+   "in_gallery": false,
+   "description": "поглед одозгора на парцелата"
+  }
+ ],
+ "older_versions_not_on_site": [
+  {
+   "source": {
+    "pdf": "Проект верзија 5 (ФАСАДА И ДВОР).pdf",
+    "page": 1
+   },
+   "status": "постара верзија на ист поглед",
+   "same_view_as_main_page": 106
+  },
+  {
+   "source": {
+    "pdf": "Проект верзија 5 (ФАСАДА И ДВОР).pdf",
+    "page": 2
+   },
+   "status": "постара верзија на ист поглед",
+   "same_view_as_main_page": 107
+  },
+  {
+   "source": {
+    "pdf": "Проект верзија 5 (ФАСАДА И ДВОР).pdf",
+    "page": 3
+   },
+   "status": "постара верзија на ист поглед",
+   "same_view_as_main_page": 108
+  },
+  {
+   "source": {
+    "pdf": "Проект верзија 5 (ФАСАДА И ДВОР).pdf",
+    "page": 4
+   },
+   "status": "постара верзија на ист поглед",
+   "same_view_as_main_page": 109
+  },
+  {
+   "source": {
+    "pdf": "Проект верзија 5 (ФАСАДА И ДВОР).pdf",
+    "page": 5
+   },
+   "status": "постара верзија на ист поглед",
+   "same_view_as_main_page": 110
+  },
+  {
+   "source": {
+    "pdf": "Проект верзија 5 (ФАСАДА И ДВОР).pdf",
+    "page": 6
+   },
+   "status": "постара верзија на ист поглед",
+   "same_view_as_main_page": 111
+  },
+  {
+   "source": {
+    "pdf": "Проект верзија 5 (ФАСАДА И ДВОР).pdf",
+    "page": 7
+   },
+   "status": "постара верзија на ист поглед",
+   "same_view_as_main_page": 112
+  },
+  {
+   "source": {
+    "pdf": "Проект верзија 5 (ФАСАДА И ДВОР).pdf",
+    "page": 8
+   },
+   "status": "постара верзија на ист поглед",
+   "same_view_as_main_page": 113
+  },
+  {
+   "source": {
+    "pdf": "Проект верзија 5 (ФАСАДА И ДВОР).pdf",
+    "page": 9
+   },
+   "status": "постара верзија на ист поглед",
+   "same_view_as_main_page": 114
+  },
+  {
+   "source": {
+    "pdf": "Проект верзија 5 (ФАСАДА И ДВОР).pdf",
+    "page": 10
+   },
+   "status": "постара верзија на ист поглед",
+   "same_view_as_main_page": 115
+  },
+  {
+   "source": {
+    "pdf": "Проект верзија 5 (ФАСАДА И ДВОР).pdf",
+    "page": 11
+   },
+   "status": "постара верзија на ист поглед",
+   "same_view_as_main_page": 116
+  },
+  {
+   "source": {
+    "pdf": "Проект верзија 5 (ФАСАДА И ДВОР).pdf",
+    "page": 12
+   },
+   "status": "постара верзија на ист поглед",
+   "same_view_as_main_page": 117
+  },
+  {
+   "source": {
+    "pdf": "Проект верзија 5 (ФАСАДА И ДВОР).pdf",
+    "page": 13
+   },
+   "status": "постара верзија на ист поглед",
+   "same_view_as_main_page": 118
+  },
+  {
+   "source": {
+    "pdf": "Проект верзија 5 (ФАСАДА И ДВОР).pdf",
+    "page": 14
+   },
+   "status": "постара верзија на ист поглед",
+   "same_view_as_main_page": 119
+  },
+  {
+   "source": {
+    "pdf": "Проект верзија 5 (ФАСАДА И ДВОР).pdf",
+    "page": 15
+   },
+   "status": "постара верзија на ист поглед",
+   "same_view_as_main_page": 120
+  },
+  {
+   "source": {
+    "pdf": "Проект верзија 5 (ФАСАДА И ДВОР).pdf",
+    "page": 16
+   },
+   "status": "постара верзија на ист поглед",
+   "same_view_as_main_page": 121
+  },
+  {
+   "source": {
+    "pdf": "Проект верзија 5 (ФАСАДА И ДВОР).pdf",
+    "page": 18
+   },
+   "status": "постара верзија на ист поглед",
+   "same_view_as_main_page": 123
+  },
+  {
+   "source": {
+    "pdf": "Проект верзија 5 (ФАСАДА И ДВОР).pdf",
+    "page": 19
+   },
+   "status": "постара верзија на ист поглед",
+   "same_view_as_main_page": 124
+  },
+  {
+   "source": {
+    "pdf": "Проект верзија 5 (ФАСАДА И ДВОР).pdf",
+    "page": 21
+   },
+   "status": "постара верзија на ист поглед",
+   "same_view_as_main_page": 125
+  },
+  {
+   "source": {
+    "pdf": "Јован визуелизација.pdf",
+    "page": 29
+   },
+   "status": "идентична (дупликат)",
+   "same_view_as_main_page": 102
+  },
+  {
+   "source": {
+    "pdf": "Јован визуелизација.pdf",
+    "page": 30
+   },
+   "status": "идентична (дупликат)",
+   "same_view_as_main_page": 101
+  },
+  {
+   "source": {
+    "pdf": "Јован визуелизација.pdf",
+    "page": 31
+   },
+   "status": "идентична (дупликат)",
+   "same_view_as_main_page": 100
+  },
+  {
+   "source": {
+    "pdf": "Јован визуелизација.pdf",
+    "page": 32
+   },
+   "status": "идентична (дупликат)",
+   "same_view_as_main_page": 99
+  },
+  {
+   "source": {
+    "pdf": "Јован визуелизација.pdf",
+    "page": 33
+   },
+   "status": "идентична (дупликат)",
+   "same_view_as_main_page": 98
+  },
+  {
+   "source": {
+    "pdf": "Јован визуелизација.pdf",
+    "page": 34
+   },
+   "status": "идентична (дупликат)",
+   "same_view_as_main_page": 97
+  },
+  {
+   "source": {
+    "pdf": "Јован визуелизација.pdf",
+    "page": 35
+   },
+   "status": "идентична (дупликат)",
+   "same_view_as_main_page": 105
+  },
+  {
+   "source": {
+    "pdf": "Јован визуелизација.pdf",
+    "page": 36
+   },
+   "status": "идентична (дупликат)",
+   "same_view_as_main_page": 104
+  },
+  {
+   "source": {
+    "pdf": "Јован визуелизација.pdf",
+    "page": 37
+   },
+   "status": "идентична (дупликат)",
+   "same_view_as_main_page": 103
+  },
+  {
+   "source": {
+    "pdf": "Проект верзија 5 (ФАСАДА И ДВОР).pdf",
+    "page": 17
+   },
+   "status": "постара верзија (2023), поглед што го нема во финалниот PDF",
+   "file": "work/arhiva/v5-p017.webp"
+  },
+  {
+   "source": {
+    "pdf": "Проект верзија 5 (ФАСАДА И ДВОР).pdf",
+    "page": 20
+   },
+   "status": "постара верзија (2023), поглед што го нема во финалниот PDF",
+   "file": "work/arhiva/v5-p020.webp"
+  },
+  {
+   "source": {
+    "pdf": "Јован визуелизација.pdf",
+    "page": 1
+   },
+   "status": "постара верзија (2024-01), квадратен кадар; дизајнот може да се разликува од финалниот",
+   "file": "work/arhiva/viz-p001.webp"
+  },
+  {
+   "source": {
+    "pdf": "Јован визуелизација.pdf",
+    "page": 2
+   },
+   "status": "постара верзија (2024-01), квадратен кадар; дизајнот може да се разликува од финалниот",
+   "file": "work/arhiva/viz-p002.webp"
+  },
+  {
+   "source": {
+    "pdf": "Јован визуелизација.pdf",
+    "page": 3
+   },
+   "status": "постара верзија (2024-01), квадратен кадар; дизајнот може да се разликува од финалниот",
+   "file": "work/arhiva/viz-p003.webp"
+  },
+  {
+   "source": {
+    "pdf": "Јован визуелизација.pdf",
+    "page": 4
+   },
+   "status": "постара верзија (2024-01), квадратен кадар; дизајнот може да се разликува од финалниот",
+   "file": "work/arhiva/viz-p004.webp"
+  },
+  {
+   "source": {
+    "pdf": "Јован визуелизација.pdf",
+    "page": 5
+   },
+   "status": "постара верзија (2024-01), квадратен кадар; дизајнот може да се разликува од финалниот",
+   "file": "work/arhiva/viz-p005.webp"
+  },
+  {
+   "source": {
+    "pdf": "Јован визуелизација.pdf",
+    "page": 6
+   },
+   "status": "постара верзија (2024-01), квадратен кадар; дизајнот може да се разликува од финалниот",
+   "file": "work/arhiva/viz-p006.webp"
+  },
+  {
+   "source": {
+    "pdf": "Јован визуелизација.pdf",
+    "page": 7
+   },
+   "status": "постара верзија (2024-01), квадратен кадар; дизајнот може да се разликува од финалниот",
+   "file": "work/arhiva/viz-p007.webp"
+  },
+  {
+   "source": {
+    "pdf": "Јован визуелизација.pdf",
+    "page": 8
+   },
+   "status": "постара верзија (2024-01), квадратен кадар; дизајнот може да се разликува од финалниот",
+   "file": "work/arhiva/viz-p008.webp"
+  },
+  {
+   "source": {
+    "pdf": "Јован визуелизација.pdf",
+    "page": 9
+   },
+   "status": "постара верзија (2024-01), квадратен кадар; дизајнот може да се разликува од финалниот",
+   "file": "work/arhiva/viz-p009.webp"
+  },
+  {
+   "source": {
+    "pdf": "Јован визуелизација.pdf",
+    "page": 10
+   },
+   "status": "постара верзија (2024-01), квадратен кадар; дизајнот може да се разликува од финалниот",
+   "file": "work/arhiva/viz-p010.webp"
+  },
+  {
+   "source": {
+    "pdf": "Јован визуелизација.pdf",
+    "page": 11
+   },
+   "status": "постара верзија (2024-01), квадратен кадар; дизајнот може да се разликува од финалниот",
+   "file": "work/arhiva/viz-p011.webp"
+  },
+  {
+   "source": {
+    "pdf": "Јован визуелизација.pdf",
+    "page": 12
+   },
+   "status": "постара верзија (2024-01), квадратен кадар; дизајнот може да се разликува од финалниот",
+   "file": "work/arhiva/viz-p012.webp"
+  },
+  {
+   "source": {
+    "pdf": "Јован визуелизација.pdf",
+    "page": 13
+   },
+   "status": "постара верзија (2024-01), квадратен кадар; дизајнот може да се разликува од финалниот",
+   "file": "work/arhiva/viz-p013.webp"
+  },
+  {
+   "source": {
+    "pdf": "Јован визуелизација.pdf",
+    "page": 14
+   },
+   "status": "постара верзија (2024-01), квадратен кадар; дизајнот може да се разликува од финалниот",
+   "file": "work/arhiva/viz-p014.webp"
+  },
+  {
+   "source": {
+    "pdf": "Јован визуелизација.pdf",
+    "page": 15
+   },
+   "status": "постара верзија (2024-01), квадратен кадар; дизајнот може да се разликува од финалниот",
+   "file": "work/arhiva/viz-p015.webp"
+  },
+  {
+   "source": {
+    "pdf": "Јован визуелизација.pdf",
+    "page": 16
+   },
+   "status": "постара верзија (2024-01), квадратен кадар; дизајнот може да се разликува од финалниот",
+   "file": "work/arhiva/viz-p016.webp"
+  },
+  {
+   "source": {
+    "pdf": "Јован визуелизација.pdf",
+    "page": 17
+   },
+   "status": "постара верзија (2024-01), квадратен кадар; дизајнот може да се разликува од финалниот",
+   "file": "work/arhiva/viz-p017.webp"
+  },
+  {
+   "source": {
+    "pdf": "Јован визуелизација.pdf",
+    "page": 18
+   },
+   "status": "постара верзија (2024-01), квадратен кадар; дизајнот може да се разликува од финалниот",
+   "file": "work/arhiva/viz-p018.webp"
+  },
+  {
+   "source": {
+    "pdf": "Јован визуелизација.pdf",
+    "page": 19
+   },
+   "status": "постара верзија (2024-01), квадратен кадар; дизајнот може да се разликува од финалниот",
+   "file": "work/arhiva/viz-p019.webp"
+  },
+  {
+   "source": {
+    "pdf": "Јован визуелизација.pdf",
+    "page": 20
+   },
+   "status": "постара верзија (2024-01), квадратен кадар; дизајнот може да се разликува од финалниот",
+   "file": "work/arhiva/viz-p020.webp"
+  },
+  {
+   "source": {
+    "pdf": "Јован визуелизација.pdf",
+    "page": 21
+   },
+   "status": "постара верзија (2024-01), квадратен кадар; дизајнот може да се разликува од финалниот",
+   "file": "work/arhiva/viz-p021.webp"
+  },
+  {
+   "source": {
+    "pdf": "Јован визуелизација.pdf",
+    "page": 22
+   },
+   "status": "постара верзија (2024-01), квадратен кадар; дизајнот може да се разликува од финалниот",
+   "file": "work/arhiva/viz-p022.webp"
+  },
+  {
+   "source": {
+    "pdf": "Јован визуелизација.pdf",
+    "page": 23
+   },
+   "status": "постара верзија (2024-01), квадратен кадар; дизајнот може да се разликува од финалниот",
+   "file": "work/arhiva/viz-p023.webp"
+  },
+  {
+   "source": {
+    "pdf": "Јован визуелизација.pdf",
+    "page": 24
+   },
+   "status": "постара верзија (2024-01), квадратен кадар; дизајнот може да се разликува од финалниот",
+   "file": "work/arhiva/viz-p024.webp"
+  },
+  {
+   "source": {
+    "pdf": "Јован визуелизација.pdf",
+    "page": 25
+   },
+   "status": "постара верзија (2024-01), квадратен кадар; дизајнот може да се разликува од финалниот",
+   "file": "work/arhiva/viz-p025.webp"
+  },
+  {
+   "source": {
+    "pdf": "Јован визуелизација.pdf",
+    "page": 26
+   },
+   "status": "постара верзија (2024-01), квадратен кадар; дизајнот може да се разликува од финалниот",
+   "file": "work/arhiva/viz-p026.webp"
+  },
+  {
+   "source": {
+    "pdf": "Јован визуелизација.pdf",
+    "page": 27
+   },
+   "status": "постара верзија (2024-01), квадратен кадар; дизајнот може да се разликува од финалниот",
+   "file": "work/arhiva/viz-p027.webp"
+  },
+  {
+   "source": {
+    "pdf": "Јован визуелизација.pdf",
+    "page": 28
+   },
+   "status": "постара верзија (2024-01), квадратен кадар; дизајнот може да се разликува од финалниот",
+   "file": "work/arhiva/viz-p028.webp"
+  }
+ ]
+}

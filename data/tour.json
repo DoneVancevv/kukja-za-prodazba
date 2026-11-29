@@ -1,0 +1,418 @@
+{
+ "_note": "Генерирано со tools/build_tour.py. Правците (bearing) на надворешните погледи се ПРОЦЕНКА од рендерите.",
+ "start_room": "prizemje-1",
+ "exterior": [
+  {
+   "id": "zapad",
+   "label": "Влез од улица",
+   "bearing": 270,
+   "entrance": {
+    "x": 0.47,
+    "y": 0.7,
+    "why": "влезната врата на рендерот (иста позиција на сите три верзии)"
+   },
+   "day": "/images/renders/fasada-den-01.webp",
+   "sunset": "/images/renders/fasada-zajdisonce-01.webp",
+   "night": "/images/renders/fasada-nok-01.webp"
+  },
+  {
+   "id": "jugozapad",
+   "label": "Југозапад",
+   "bearing": 225,
+   "day": "/images/renders/fasada-den-02.webp",
+   "sunset": "/images/renders/fasada-zajdisonce-02.webp",
+   "night": "/images/renders/fasada-nok-02.webp"
+  },
+  {
+   "id": "jugoistok",
+   "label": "Југоисток, од дворот",
+   "bearing": 135,
+   "day": "/images/renders/fasada-den-04.webp",
+   "sunset": null,
+   "night": "/images/renders/fasada-nok-04.webp"
+  },
+  {
+   "id": "istok",
+   "label": "Исток, од дворот",
+   "bearing": 90,
+   "day": "/images/renders/fasada-den-05.webp",
+   "sunset": null,
+   "night": "/images/renders/fasada-nok-05.webp"
+  },
+  {
+   "id": "severoistok",
+   "label": "Североисток",
+   "bearing": 45,
+   "day": "/images/renders/fasada-den-06.webp",
+   "sunset": null,
+   "night": "/images/renders/fasada-nok-06.webp"
+  },
+  {
+   "id": "severozapad",
+   "label": "Северозапад, кон гаражата",
+   "bearing": 300,
+   "day": "/images/renders/fasada-den-03.webp",
+   "sunset": "/images/renders/fasada-zajdisonce-03.webp",
+   "night": "/images/renders/fasada-nok-03.webp"
+  }
+ ],
+ "yard": {
+  "night": [
+   "/images/renders/dvor-nok-01.webp",
+   "/images/renders/dvor-nok-02.webp",
+   "/images/renders/dvor-nok-03.webp",
+   "/images/renders/dvor-nok-04.webp",
+   "/images/renders/dvor-nok-05.webp",
+   "/images/renders/dvor-nok-06.webp",
+   "/images/renders/dvor-nok-07.webp",
+   "/images/renders/dvor-nok-08.webp"
+  ],
+  "sunset": [
+   "/images/renders/dvor-zajdisonce-01.webp",
+   "/images/renders/dvor-zajdisonce-02.webp",
+   "/images/renders/dvor-zajdisonce-03.webp",
+   "/images/renders/dvor-zajdisonce-04.webp"
+  ]
+ },
+ "rooms": {
+  "prizemje-1": {
+   "name": "Влезен хол",
+   "area_m2": 15.2,
+   "floor": "prizemje",
+   "floor_name": "Приземје",
+   "day": [
+    "/images/renders/vlezen-hol-01.webp",
+    "/images/renders/hodnik-01.webp",
+    "/images/renders/hodnik-02.webp",
+    "/images/renders/hodnik-03.webp",
+    "/images/renders/hodnik-04.webp",
+    "/images/renders/hodnik-05.webp"
+   ],
+   "evening": [],
+   "links": [
+    "prizemje-3",
+    "prizemje-4",
+    "prizemje-5",
+    "prizemje-7",
+    "prizemje-2"
+   ]
+  },
+  "prizemje-2": {
+   "name": "Скали",
+   "area_m2": 7.2,
+   "floor": "prizemje",
+   "floor_name": "Приземје",
+   "day": [
+    "/images/renders/skali-01.webp",
+    "/images/renders/skali-02.webp"
+   ],
+   "evening": [],
+   "links": [
+    "prizemje-1",
+    "kat-1",
+    "suteren-4"
+   ]
+  },
+  "prizemje-3": {
+   "name": "Дневна соба",
+   "area_m2": 26.0,
+   "floor": "prizemje",
+   "floor_name": "Приземје",
+   "day": [
+    "/images/renders/dnevna-01.webp",
+    "/images/renders/dnevna-02.webp",
+    "/images/renders/dnevna-03.webp",
+    "/images/renders/dnevna-04.webp"
+   ],
+   "evening": [
+    "/images/renders/dnevna-vecer-01.webp",
+    "/images/renders/dnevna-vecer-02.webp"
+   ],
+   "links": [
+    "prizemje-1",
+    "prizemje-4",
+    "prizemje-5"
+   ]
+  },
+  "prizemje-4": {
+   "name": "Трпезарија",
+   "area_m2": 14.0,
+   "floor": "prizemje",
+   "floor_name": "Приземје",
+   "day": [
+    "/images/renders/trpezarija-01.webp"
+   ],
+   "evening": [
+    "/images/renders/trpezarija-vecer-01.webp"
+   ],
+   "links": [
+    "prizemje-3",
+    "prizemje-5",
+    "prizemje-1"
+   ]
+  },
+  "prizemje-5": {
+   "name": "Кујна",
+   "area_m2": 22.8,
+   "floor": "prizemje",
+   "floor_name": "Приземје",
+   "day": [
+    "/images/renders/kujna-01.webp",
+    "/images/renders/kujna-02.webp",
+    "/images/renders/kujna-03.webp",
+    "/images/renders/kujna-04.webp",
+    "/images/renders/kujna-05.webp",
+    "/images/renders/kujna-06.webp"
+   ],
+   "evening": [
+    "/images/renders/kujna-vecer-01.webp",
+    "/images/renders/kujna-vecer-02.webp"
+   ],
+   "links": [
+    "prizemje-4",
+    "prizemje-3",
+    "prizemje-6",
+    "prizemje-1"
+   ]
+  },
+  "prizemje-6": {
+   "name": "Шпајз",
+   "area_m2": 3.4,
+   "floor": "prizemje",
+   "floor_name": "Приземје",
+   "day": [
+    "/images/renders/shpajz-01.webp"
+   ],
+   "evening": [],
+   "links": [
+    "prizemje-5"
+   ]
+  },
+  "prizemje-7": {
+   "name": "Работна соба",
+   "area_m2": 11.5,
+   "floor": "prizemje",
+   "floor_name": "Приземје",
+   "day": [
+    "/images/renders/rabotna-soba-01.webp",
+    "/images/renders/rabotna-soba-02.webp",
+    "/images/renders/rabotna-soba-03.webp"
+   ],
+   "evening": [],
+   "links": [
+    "prizemje-1"
+   ]
+  },
+  "suteren-4": {
+   "name": "Соба за забава",
+   "area_m2": 54.2,
+   "floor": "suteren",
+   "floor_name": "Сутерен",
+   "day": [
+    "/images/renders/soba-za-zabava-01.webp",
+    "/images/renders/soba-za-zabava-02.webp",
+    "/images/renders/soba-za-zabava-03.webp",
+    "/images/renders/soba-za-zabava-04.webp",
+    "/images/renders/soba-za-zabava-05.webp"
+   ],
+   "evening": [
+    "/images/renders/soba-za-zabava-vecer-01.webp",
+    "/images/renders/soba-za-zabava-vecer-02.webp"
+   ],
+   "links": [
+    "suteren-6",
+    "suteren-5",
+    "suteren-3",
+    "prizemje-2"
+   ]
+  },
+  "suteren-6": {
+   "name": "Сауна",
+   "area_m2": 8.8,
+   "floor": "suteren",
+   "floor_name": "Сутерен",
+   "day": [
+    "/images/renders/sauna-01.webp",
+    "/images/renders/sauna-02.webp"
+   ],
+   "evening": [],
+   "links": [
+    "suteren-4",
+    "suteren-5",
+    "suteren-3",
+    "prizemje-2"
+   ]
+  },
+  "suteren-5": {
+   "name": "Бања",
+   "area_m2": 5.3,
+   "floor": "suteren",
+   "floor_name": "Сутерен",
+   "day": [
+    "/images/renders/banja-suteren-01.webp"
+   ],
+   "evening": [],
+   "links": [
+    "suteren-4",
+    "suteren-6",
+    "suteren-3",
+    "prizemje-2"
+   ]
+  },
+  "suteren-3": {
+   "name": "Помошна просторија",
+   "area_m2": 24.0,
+   "floor": "suteren",
+   "floor_name": "Сутерен",
+   "day": [
+    "/images/renders/pomoshna-prostorija-01.webp"
+   ],
+   "evening": [],
+   "links": [
+    "suteren-4",
+    "suteren-6",
+    "suteren-5",
+    "prizemje-2"
+   ]
+  },
+  "kat-1": {
+   "name": "Ходник на катот",
+   "area_m2": 10.5,
+   "floor": "kat",
+   "floor_name": "Кат",
+   "day": [
+    "/images/renders/hodnik-kat-01.webp",
+    "/images/renders/hodnik-kat-02.webp",
+    "/images/renders/hodnik-kat-03.webp"
+   ],
+   "evening": [],
+   "links": [
+    "kat-3",
+    "kat-7",
+    "kat-8",
+    "kat-10",
+    "banji",
+    "prizemje-2"
+   ]
+  },
+  "kat-3": {
+   "name": "Спална соба",
+   "area_m2": 19.3,
+   "floor": "kat",
+   "floor_name": "Кат",
+   "day": [
+    "/images/renders/spalna-01.webp",
+    "/images/renders/spalna-02.webp",
+    "/images/renders/spalna-03.webp",
+    "/images/renders/spalna-04.webp"
+   ],
+   "evening": [
+    "/images/renders/spalna-vecer-01.webp",
+    "/images/renders/spalna-vecer-02.webp"
+   ],
+   "links": [
+    "kat-1",
+    "kat-5",
+    "kat-4"
+   ]
+  },
+  "kat-4": {
+   "name": "Просторија за када",
+   "area_m2": 12.0,
+   "floor": "kat",
+   "floor_name": "Кат",
+   "day": [
+    "/images/renders/soba-so-kada-01.webp",
+    "/images/renders/soba-so-kada-02.webp",
+    "/images/renders/soba-so-kada-03.webp"
+   ],
+   "evening": [
+    "/images/renders/soba-so-kada-vecer-01.webp",
+    "/images/renders/soba-so-kada-vecer-02.webp"
+   ],
+   "links": [
+    "kat-3"
+   ]
+  },
+  "kat-5": {
+   "name": "Гардеробер",
+   "area_m2": 9.3,
+   "floor": "kat",
+   "floor_name": "Кат",
+   "day": [
+    "/images/renders/garderober-01.webp",
+    "/images/renders/garderober-02.webp"
+   ],
+   "evening": [],
+   "links": [
+    "kat-3"
+   ]
+  },
+  "kat-7": {
+   "name": "Детска соба",
+   "area_m2": 11.8,
+   "floor": "kat",
+   "floor_name": "Кат",
+   "day": [
+    "/images/renders/detska-1-01.webp",
+    "/images/renders/detska-1-02.webp",
+    "/images/renders/detska-1-03.webp",
+    "/images/renders/detska-1-04.webp"
+   ],
+   "evening": [],
+   "links": [
+    "kat-1"
+   ]
+  },
+  "kat-8": {
+   "name": "Детска соба",
+   "area_m2": 12.4,
+   "floor": "kat",
+   "floor_name": "Кат",
+   "day": [
+    "/images/renders/detska-2-01.webp",
+    "/images/renders/detska-2-02.webp",
+    "/images/renders/detska-2-03.webp",
+    "/images/renders/detska-2-04.webp"
+   ],
+   "evening": [],
+   "links": [
+    "kat-1"
+   ]
+  },
+  "kat-10": {
+   "name": "Утилити",
+   "area_m2": 7.0,
+   "floor": "kat",
+   "floor_name": "Кат",
+   "day": [
+    "/images/renders/utiliti-01.webp",
+    "/images/renders/utiliti-02.webp"
+   ],
+   "evening": [],
+   "links": [
+    "kat-1"
+   ]
+  },
+  "banji": {
+   "name": "Бањи",
+   "area_m2": null,
+   "floor": null,
+   "note": "Рендерите 97-104 се бањи во ист стил; во проектот не е означено која е која (тоалет на приземје, бања 6 и бања 9 на катот).",
+   "day": [
+    "/images/renders/banja-01.webp",
+    "/images/renders/banja-02.webp",
+    "/images/renders/banja-03.webp",
+    "/images/renders/banja-04.webp",
+    "/images/renders/banja-05.webp",
+    "/images/renders/banja-06.webp",
+    "/images/renders/banja-07.webp",
+    "/images/renders/banja-08.webp"
+   ],
+   "evening": [],
+   "links": [
+    "kat-1"
+   ]
+  }
+ }
+}

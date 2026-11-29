@@ -1,0 +1,48 @@
+/* Почетен поглед: куќата однадвор, со вртење */
+.ex { position: relative; height: 100svh; min-height: 520px; overflow: hidden; background: #15161a; color: #fff; outline: none; user-select: none; -webkit-user-select: none; }
+.ex-stage { position: absolute; inset: 0; cursor: grab; touch-action: pan-y; }
+.ex-stage:active { cursor: grabbing; }
+.ex-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transform: translateX(var(--from, 0)) scale(1.04);
+  transition: opacity .75s ease, transform .75s cubic-bezier(.2,.7,.2,1); }
+.ex-img.on { opacity: 1; transform: none; }
+.ex-img.out { opacity: 0; transform: translateX(var(--to, 0)) scale(1.04); }
+.ex-shade { position: absolute; inset: 0; pointer-events: none;
+  background: linear-gradient(to bottom, rgba(10,10,12,.35) 0%, rgba(10,10,12,0) 22%, rgba(10,10,12,0) 60%, rgba(10,10,12,.65) 100%); }
+
+/* „ВЛЕЗИ“ на влезната врата */
+.ex-door { position: absolute; transform: translate(-50%, -50%); z-index: 3; background: none; border: 0; cursor: pointer; padding: 0;
+  display: flex; flex-direction: column; align-items: center; gap: 10px; color: #fff; font: inherit; }
+.ex-door-ring { width: 26px; height: 26px; border-radius: 50%; background: #f3ead9; box-shadow: 0 0 0 0 rgba(243,234,217,.7); animation: exPulse 1.8s infinite; }
+.ex-door-txt { font: 600 15px var(--font-body, system-ui); letter-spacing: .22em; padding: 12px 26px; border-radius: 999px; background: rgba(18,18,20,.72);
+  backdrop-filter: blur(8px); border: 1px solid rgba(243,234,217,.6); transition: background .2s, color .2s; }
+.ex-door:hover .ex-door-txt, .ex-door:focus-visible .ex-door-txt { background: #f3ead9; color: #1b1a18; }
+.ex-door:focus-visible { outline: none; }
+@keyframes exPulse { 0% { box-shadow: 0 0 0 0 rgba(243,234,217,.7); } 70% { box-shadow: 0 0 0 22px rgba(243,234,217,0); } 100% { box-shadow: 0 0 0 0 rgba(243,234,217,0); } }
+
+.ex-bar { position: absolute; left: 0; right: 0; bottom: 22px; display: flex; align-items: center; justify-content: center; gap: 14px; flex-wrap: wrap; padding: 0 16px; z-index: 2; }
+.ex-bar button { font: inherit; color: inherit; cursor: pointer; border: 0; }
+.ex-bar button:focus-visible { outline: 2px solid #d8b98a; outline-offset: 2px; }
+.ex-nav, .ex-time, .ex-actions { display: flex; align-items: center; gap: 4px; padding: 4px; border-radius: 999px; background: rgba(18,18,20,.55); backdrop-filter: blur(10px); }
+.ex-arrow { width: 44px; height: 44px; border-radius: 50%; background: transparent; font-size: 28px !important; line-height: 1; }
+.ex-arrow:hover { background: rgba(255,255,255,.14); }
+.ex-label { min-width: 190px; text-align: center; font-size: 14px; letter-spacing: .04em; }
+.ex-time button, .ex-actions button { padding: 10px 16px; border-radius: 999px; background: transparent; font-size: 14px; }
+.ex-time button:hover:not(:disabled), .ex-actions button:hover { background: rgba(255,255,255,.14); }
+.ex-time button.on { background: #f3ead9; color: #1b1a18; }
+.ex-time button:disabled { opacity: .35; cursor: not-allowed; }
+.ex-compass svg { width: 58px; height: 58px; display: block; }
+.ex-compass .c { fill: rgba(18,18,20,.55); stroke: rgba(255,255,255,.5); stroke-width: 1.5; }
+.ex-compass .n { fill: #d8b98a; font: 600 13px system-ui; text-anchor: middle; }
+.ex-compass .h { fill: #f3ead9; }
+.ex-compass .cam { fill: #d8b98a; transition: transform .6s; }
+.ex-hint { position: absolute; top: 18px; left: 0; right: 0; text-align: center; margin: 0; font-size: 13px; letter-spacing: .06em; color: rgba(255,255,255,.85); text-shadow: 0 1px 4px rgba(0,0,0,.6); z-index: 2; pointer-events: none; }
+
+@media (max-width: 700px) {
+  .ex-label { min-width: 0; flex: 1; font-size: 13px; }
+  .ex-nav { order: 1; width: 100%; }
+  .ex-time { order: 2; }
+  .ex-actions { order: 3; }
+  .ex-compass { position: absolute; top: -70px; right: 16px; }
+  .ex-time button, .ex-actions button { padding: 9px 12px; font-size: 13px; }
+}
+.ex [hidden] { display: none !important; }

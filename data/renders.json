@@ -1,0 +1,1861 @@
+{
+ "_note": "pdf_page = страница во „Проект - Јован Поп-Петров - Finalen 2025.pdf“. Ентериер: нема камери во проектот -> hotspot = ознака на просторијата, view_dir = null. Двор: камери од стр. 30 (C1-C6), поврзувањето рендер->стрелка е ПРЕДЛОГ (confidence).",
+ "cameras_page30": {
+  "C1": {
+   "xz": [
+    -0.25,
+    0.2
+   ],
+   "arrows_xz": [
+    [
+     -1.26,
+     0.98
+    ],
+    [
+     -1.26,
+     -0.68
+    ]
+   ],
+   "where": "СИ агол на терасата со плочки (пред соба за забава)"
+  },
+  "C2": {
+   "xz": [
+    3.0,
+    13.1
+   ],
+   "arrows_xz": [
+    [
+     3.12,
+     14.4
+    ],
+    [
+     1.66,
+     13.36
+    ]
+   ],
+   "where": "агол на гаражата кон улица"
+  },
+  "C3": {
+   "xz": [
+    3.41,
+    7.62
+   ],
+   "arrows_xz": [
+    [
+     4.75,
+     7.94
+    ],
+    [
+     3.36,
+     9.04
+    ]
+   ],
+   "where": "влезен двор пред влезната врата"
+  },
+  "C4": {
+   "xz": [
+    14.53,
+    8.9
+   ],
+   "arrows_xz": [
+    [
+     15.51,
+     9.61
+    ],
+    [
+     13.8,
+     9.94
+    ]
+   ],
+   "where": "ЈЗ агол на куќата, кон јужниот двор"
+  },
+  "C5": {
+   "xz": [
+    14.92,
+    4.44
+   ],
+   "arrows_xz": [
+    [
+     15.26,
+     3.21
+    ],
+    [
+     16.11,
+     5.02
+    ]
+   ],
+   "where": "на терасата (ознака „на тераса“), до скалите кон перголата"
+  },
+  "C6": {
+   "xz": [
+    13.64,
+    -0.15
+   ],
+   "arrows_xz": [
+    [
+     12.52,
+     -0.75
+    ],
+    [
+     14.09,
+     -1.33
+    ]
+   ],
+   "where": "ЈИ агол на терасата со плочки"
+  }
+ },
+ "renders": [
+  {
+   "pdf_page": 32,
+   "room_id": "prizemje-5",
+   "gallery_category": "dneven",
+   "time_of_day": "day",
+   "confidence": "high",
+   "description": "кујна со остров, мермер и даб",
+   "floor": "prizemje",
+   "hotspot_xz": [
+    12.6,
+    7.47
+   ],
+   "hotspot_y": 1.2,
+   "camera_xz": null,
+   "view_dir": null,
+   "position_source": "ознака на просторијата (нема позиција на камера во проектот)",
+   "image": "public/images/renders/kujna-01.webp",
+   "thumb": "public/images/renders/thumbs/kujna-01.webp"
+  },
+  {
+   "pdf_page": 33,
+   "room_id": "prizemje-5",
+   "gallery_category": "dneven",
+   "time_of_day": "day",
+   "confidence": "high",
+   "description": "кујна со остров, мермер и даб",
+   "floor": "prizemje",
+   "hotspot_xz": [
+    12.6,
+    7.47
+   ],
+   "hotspot_y": 1.2,
+   "camera_xz": null,
+   "view_dir": null,
+   "position_source": "ознака на просторијата (нема позиција на камера во проектот)",
+   "image": "public/images/renders/kujna-02.webp",
+   "thumb": "public/images/renders/thumbs/kujna-02.webp"
+  },
+  {
+   "pdf_page": 34,
+   "room_id": "prizemje-5",
+   "gallery_category": "dneven",
+   "time_of_day": "day",
+   "confidence": "high",
+   "description": "кујна со остров, мермер и даб",
+   "floor": "prizemje",
+   "hotspot_xz": [
+    12.6,
+    7.47
+   ],
+   "hotspot_y": 1.2,
+   "camera_xz": null,
+   "view_dir": null,
+   "position_source": "ознака на просторијата (нема позиција на камера во проектот)",
+   "image": "public/images/renders/kujna-03.webp",
+   "thumb": "public/images/renders/thumbs/kujna-03.webp"
+  },
+  {
+   "pdf_page": 35,
+   "room_id": "prizemje-5",
+   "gallery_category": "dneven",
+   "time_of_day": "day",
+   "confidence": "high",
+   "description": "кујна со остров, мермер и даб",
+   "floor": "prizemje",
+   "hotspot_xz": [
+    12.6,
+    7.47
+   ],
+   "hotspot_y": 1.2,
+   "camera_xz": null,
+   "view_dir": null,
+   "position_source": "ознака на просторијата (нема позиција на камера во проектот)",
+   "image": "public/images/renders/kujna-04.webp",
+   "thumb": "public/images/renders/thumbs/kujna-04.webp"
+  },
+  {
+   "pdf_page": 36,
+   "room_id": "prizemje-5",
+   "gallery_category": "dneven",
+   "time_of_day": "day",
+   "confidence": "high",
+   "description": "кујна со остров, мермер и даб",
+   "floor": "prizemje",
+   "hotspot_xz": [
+    12.6,
+    7.47
+   ],
+   "hotspot_y": 1.2,
+   "camera_xz": null,
+   "view_dir": null,
+   "position_source": "ознака на просторијата (нема позиција на камера во проектот)",
+   "image": "public/images/renders/kujna-05.webp",
+   "thumb": "public/images/renders/thumbs/kujna-05.webp"
+  },
+  {
+   "pdf_page": 37,
+   "room_id": "prizemje-5",
+   "gallery_category": "dneven",
+   "time_of_day": "day",
+   "confidence": "high",
+   "description": "кујна со остров, мермер и даб",
+   "floor": "prizemje",
+   "hotspot_xz": [
+    12.6,
+    7.47
+   ],
+   "hotspot_y": 1.2,
+   "camera_xz": null,
+   "view_dir": null,
+   "position_source": "ознака на просторијата (нема позиција на камера во проектот)",
+   "image": "public/images/renders/kujna-06.webp",
+   "thumb": "public/images/renders/thumbs/kujna-06.webp"
+  },
+  {
+   "pdf_page": 38,
+   "room_id": "prizemje-4",
+   "gallery_category": "dneven",
+   "time_of_day": "day",
+   "confidence": "high",
+   "description": "трпезарија",
+   "floor": "prizemje",
+   "hotspot_xz": [
+    11.29,
+    2.0
+   ],
+   "hotspot_y": 1.2,
+   "camera_xz": null,
+   "view_dir": null,
+   "position_source": "ознака на просторијата (нема позиција на камера во проектот)",
+   "image": "public/images/renders/trpezarija-01.webp",
+   "thumb": "public/images/renders/thumbs/trpezarija-01.webp"
+  },
+  {
+   "pdf_page": 39,
+   "room_id": "prizemje-3",
+   "gallery_category": "dneven",
+   "time_of_day": "day",
+   "confidence": "high",
+   "description": "дневна соба со камин",
+   "floor": "prizemje",
+   "hotspot_xz": [
+    4.61,
+    1.94
+   ],
+   "hotspot_y": 1.2,
+   "camera_xz": null,
+   "view_dir": null,
+   "position_source": "ознака на просторијата (нема позиција на камера во проектот)",
+   "image": "public/images/renders/dnevna-01.webp",
+   "thumb": "public/images/renders/thumbs/dnevna-01.webp"
+  },
+  {
+   "pdf_page": 40,
+   "room_id": "prizemje-3",
+   "gallery_category": "dneven",
+   "time_of_day": "day",
+   "confidence": "high",
+   "description": "дневна соба со камин",
+   "floor": "prizemje",
+   "hotspot_xz": [
+    4.61,
+    1.94
+   ],
+   "hotspot_y": 1.2,
+   "camera_xz": null,
+   "view_dir": null,
+   "position_source": "ознака на просторијата (нема позиција на камера во проектот)",
+   "image": "public/images/renders/dnevna-02.webp",
+   "thumb": "public/images/renders/thumbs/dnevna-02.webp"
+  },
+  {
+   "pdf_page": 41,
+   "room_id": "prizemje-3",
+   "gallery_category": "dneven",
+   "time_of_day": "day",
+   "confidence": "high",
+   "description": "дневна соба со камин",
+   "floor": "prizemje",
+   "hotspot_xz": [
+    4.61,
+    1.94
+   ],
+   "hotspot_y": 1.2,
+   "camera_xz": null,
+   "view_dir": null,
+   "position_source": "ознака на просторијата (нема позиција на камера во проектот)",
+   "image": "public/images/renders/dnevna-03.webp",
+   "thumb": "public/images/renders/thumbs/dnevna-03.webp"
+  },
+  {
+   "pdf_page": 42,
+   "room_id": "prizemje-3",
+   "gallery_category": "dneven",
+   "time_of_day": "day",
+   "confidence": "high",
+   "description": "дневна соба со камин",
+   "floor": "prizemje",
+   "hotspot_xz": [
+    4.61,
+    1.94
+   ],
+   "hotspot_y": 1.2,
+   "camera_xz": null,
+   "view_dir": null,
+   "position_source": "ознака на просторијата (нема позиција на камера во проектот)",
+   "image": "public/images/renders/dnevna-04.webp",
+   "thumb": "public/images/renders/thumbs/dnevna-04.webp"
+  },
+  {
+   "pdf_page": 43,
+   "room_id": "prizemje-5",
+   "gallery_category": "dneven",
+   "time_of_day": "evening",
+   "confidence": "high",
+   "description": "кујна, вечерно осветлување (иста камера како стр. 33 и 36)",
+   "floor": "prizemje",
+   "hotspot_xz": [
+    12.6,
+    7.47
+   ],
+   "hotspot_y": 1.2,
+   "camera_xz": null,
+   "view_dir": null,
+   "position_source": "ознака на просторијата (нема позиција на камера во проектот)",
+   "image": "public/images/renders/kujna-vecer-01.webp",
+   "thumb": "public/images/renders/thumbs/kujna-vecer-01.webp"
+  },
+  {
+   "pdf_page": 44,
+   "room_id": "prizemje-5",
+   "gallery_category": "dneven",
+   "time_of_day": "evening",
+   "confidence": "high",
+   "description": "кујна, вечерно осветлување (иста камера како стр. 33 и 36)",
+   "floor": "prizemje",
+   "hotspot_xz": [
+    12.6,
+    7.47
+   ],
+   "hotspot_y": 1.2,
+   "camera_xz": null,
+   "view_dir": null,
+   "position_source": "ознака на просторијата (нема позиција на камера во проектот)",
+   "image": "public/images/renders/kujna-vecer-02.webp",
+   "thumb": "public/images/renders/thumbs/kujna-vecer-02.webp"
+  },
+  {
+   "pdf_page": 45,
+   "room_id": "prizemje-4",
+   "gallery_category": "dneven",
+   "time_of_day": "evening",
+   "confidence": "high",
+   "description": "трпезарија, вечерно осветлување",
+   "floor": "prizemje",
+   "hotspot_xz": [
+    11.29,
+    2.0
+   ],
+   "hotspot_y": 1.2,
+   "camera_xz": null,
+   "view_dir": null,
+   "position_source": "ознака на просторијата (нема позиција на камера во проектот)",
+   "image": "public/images/renders/trpezarija-vecer-01.webp",
+   "thumb": "public/images/renders/thumbs/trpezarija-vecer-01.webp"
+  },
+  {
+   "pdf_page": 46,
+   "room_id": "prizemje-3",
+   "gallery_category": "dneven",
+   "time_of_day": "evening",
+   "confidence": "high",
+   "description": "дневна соба, вечер",
+   "floor": "prizemje",
+   "hotspot_xz": [
+    4.61,
+    1.94
+   ],
+   "hotspot_y": 1.2,
+   "camera_xz": null,
+   "view_dir": null,
+   "position_source": "ознака на просторијата (нема позиција на камера во проектот)",
+   "image": "public/images/renders/dnevna-vecer-01.webp",
+   "thumb": "public/images/renders/thumbs/dnevna-vecer-01.webp"
+  },
+  {
+   "pdf_page": 47,
+   "room_id": "prizemje-3",
+   "gallery_category": "dneven",
+   "time_of_day": "evening",
+   "confidence": "high",
+   "description": "дневна соба, вечер",
+   "floor": "prizemje",
+   "hotspot_xz": [
+    4.61,
+    1.94
+   ],
+   "hotspot_y": 1.2,
+   "camera_xz": null,
+   "view_dir": null,
+   "position_source": "ознака на просторијата (нема позиција на камера во проектот)",
+   "image": "public/images/renders/dnevna-vecer-01.webp",
+   "thumb": "public/images/renders/thumbs/dnevna-vecer-01.webp",
+   "duplicate_of_page": 46
+  },
+  {
+   "pdf_page": 48,
+   "room_id": "prizemje-3",
+   "gallery_category": "dneven",
+   "time_of_day": "evening",
+   "confidence": "high",
+   "description": "дневна соба, вечер",
+   "floor": "prizemje",
+   "hotspot_xz": [
+    4.61,
+    1.94
+   ],
+   "hotspot_y": 1.2,
+   "camera_xz": null,
+   "view_dir": null,
+   "position_source": "ознака на просторијата (нема позиција на камера во проектот)",
+   "image": "public/images/renders/dnevna-vecer-02.webp",
+   "thumb": "public/images/renders/thumbs/dnevna-vecer-02.webp"
+  },
+  {
+   "pdf_page": 49,
+   "room_id": "prizemje-7",
+   "gallery_category": "dneven",
+   "time_of_day": "day",
+   "confidence": "high",
+   "description": "работна соба",
+   "floor": "prizemje",
+   "hotspot_xz": [
+    2.37,
+    1.95
+   ],
+   "hotspot_y": 1.2,
+   "camera_xz": null,
+   "view_dir": null,
+   "position_source": "ознака на просторијата (нема позиција на камера во проектот)",
+   "image": "public/images/renders/rabotna-soba-01.webp",
+   "thumb": "public/images/renders/thumbs/rabotna-soba-01.webp"
+  },
+  {
+   "pdf_page": 50,
+   "room_id": "prizemje-7",
+   "gallery_category": "dneven",
+   "time_of_day": "day",
+   "confidence": "high",
+   "description": "работна соба",
+   "floor": "prizemje",
+   "hotspot_xz": [
+    2.37,
+    1.95
+   ],
+   "hotspot_y": 1.2,
+   "camera_xz": null,
+   "view_dir": null,
+   "position_source": "ознака на просторијата (нема позиција на камера во проектот)",
+   "image": "public/images/renders/rabotna-soba-02.webp",
+   "thumb": "public/images/renders/thumbs/rabotna-soba-02.webp"
+  },
+  {
+   "pdf_page": 51,
+   "room_id": "prizemje-7",
+   "gallery_category": "dneven",
+   "time_of_day": "day",
+   "confidence": "high",
+   "description": "работна соба",
+   "floor": "prizemje",
+   "hotspot_xz": [
+    2.37,
+    1.95
+   ],
+   "hotspot_y": 1.2,
+   "camera_xz": null,
+   "view_dir": null,
+   "position_source": "ознака на просторијата (нема позиција на камера во проектот)",
+   "image": "public/images/renders/rabotna-soba-03.webp",
+   "thumb": "public/images/renders/thumbs/rabotna-soba-03.webp"
+  },
+  {
+   "pdf_page": 52,
+   "room_id": "suteren-3",
+   "gallery_category": "velnes_zabava",
+   "time_of_day": "day",
+   "confidence": "medium",
+   "description": "помошна просторија (празна, бела; прозорец под плафон 245/90)",
+   "floor": "suteren",
+   "hotspot_xz": [
+    11.7,
+    6.03
+   ],
+   "hotspot_y": -1.63,
+   "camera_xz": null,
+   "view_dir": null,
+   "position_source": "ознака на просторијата (нема позиција на камера во проектот)",
+   "image": "public/images/renders/pomoshna-prostorija-01.webp",
+   "thumb": "public/images/renders/thumbs/pomoshna-prostorija-01.webp"
+  },
+  {
+   "pdf_page": 53,
+   "room_id": "suteren-4",
+   "gallery_category": "velnes_zabava",
+   "time_of_day": "day",
+   "confidence": "high",
+   "description": "соба за забава: бар, ТВ, билијард",
+   "floor": "suteren",
+   "hotspot_xz": [
+    7.31,
+    1.09
+   ],
+   "hotspot_y": -1.63,
+   "camera_xz": null,
+   "view_dir": null,
+   "position_source": "ознака на просторијата (нема позиција на камера во проектот)",
+   "image": "public/images/renders/soba-za-zabava-01.webp",
+   "thumb": "public/images/renders/thumbs/soba-za-zabava-01.webp"
+  },
+  {
+   "pdf_page": 54,
+   "room_id": "suteren-4",
+   "gallery_category": "velnes_zabava",
+   "time_of_day": "day",
+   "confidence": "high",
+   "description": "соба за забава: бар, ТВ, билијард",
+   "floor": "suteren",
+   "hotspot_xz": [
+    7.31,
+    1.09
+   ],
+   "hotspot_y": -1.63,
+   "camera_xz": null,
+   "view_dir": null,
+   "position_source": "ознака на просторијата (нема позиција на камера во проектот)",
+   "image": "public/images/renders/soba-za-zabava-02.webp",
+   "thumb": "public/images/renders/thumbs/soba-za-zabava-02.webp"
+  },
+  {
+   "pdf_page": 55,
+   "room_id": "suteren-4",
+   "gallery_category": "velnes_zabava",
+   "time_of_day": "day",
+   "confidence": "high",
+   "description": "соба за забава: бар, ТВ, билијард",
+   "floor": "suteren",
+   "hotspot_xz": [
+    7.31,
+    1.09
+   ],
+   "hotspot_y": -1.63,
+   "camera_xz": null,
+   "view_dir": null,
+   "position_source": "ознака на просторијата (нема позиција на камера во проектот)",
+   "image": "public/images/renders/soba-za-zabava-03.webp",
+   "thumb": "public/images/renders/thumbs/soba-za-zabava-03.webp"
+  },
+  {
+   "pdf_page": 56,
+   "room_id": "suteren-4",
+   "gallery_category": "velnes_zabava",
+   "time_of_day": "day",
+   "confidence": "high",
+   "description": "соба за забава: бар, ТВ, билијард",
+   "floor": "suteren",
+   "hotspot_xz": [
+    7.31,
+    1.09
+   ],
+   "hotspot_y": -1.63,
+   "camera_xz": null,
+   "view_dir": null,
+   "position_source": "ознака на просторијата (нема позиција на камера во проектот)",
+   "image": "public/images/renders/soba-za-zabava-04.webp",
+   "thumb": "public/images/renders/thumbs/soba-za-zabava-04.webp"
+  },
+  {
+   "pdf_page": 57,
+   "room_id": "suteren-4",
+   "gallery_category": "velnes_zabava",
+   "time_of_day": "day",
+   "confidence": "high",
+   "description": "соба за забава: бар, ТВ, билијард",
+   "floor": "suteren",
+   "hotspot_xz": [
+    7.31,
+    1.09
+   ],
+   "hotspot_y": -1.63,
+   "camera_xz": null,
+   "view_dir": null,
+   "position_source": "ознака на просторијата (нема позиција на камера во проектот)",
+   "image": "public/images/renders/soba-za-zabava-05.webp",
+   "thumb": "public/images/renders/thumbs/soba-za-zabava-05.webp"
+  },
+  {
+   "pdf_page": 58,
+   "room_id": "suteren-4",
+   "gallery_category": "velnes_zabava",
+   "time_of_day": "evening",
+   "confidence": "high",
+   "description": "соба за забава, вечер",
+   "floor": "suteren",
+   "hotspot_xz": [
+    7.31,
+    1.09
+   ],
+   "hotspot_y": -1.63,
+   "camera_xz": null,
+   "view_dir": null,
+   "position_source": "ознака на просторијата (нема позиција на камера во проектот)",
+   "image": "public/images/renders/soba-za-zabava-vecer-01.webp",
+   "thumb": "public/images/renders/thumbs/soba-za-zabava-vecer-01.webp"
+  },
+  {
+   "pdf_page": 59,
+   "room_id": "suteren-4",
+   "gallery_category": "velnes_zabava",
+   "time_of_day": "evening",
+   "confidence": "high",
+   "description": "соба за забава, вечер",
+   "floor": "suteren",
+   "hotspot_xz": [
+    7.31,
+    1.09
+   ],
+   "hotspot_y": -1.63,
+   "camera_xz": null,
+   "view_dir": null,
+   "position_source": "ознака на просторијата (нема позиција на камера во проектот)",
+   "image": "public/images/renders/soba-za-zabava-vecer-02.webp",
+   "thumb": "public/images/renders/thumbs/soba-za-zabava-vecer-02.webp"
+  },
+  {
+   "pdf_page": 60,
+   "room_id": "kat-7",
+   "gallery_category": "spalni",
+   "time_of_day": "day",
+   "confidence": "medium",
+   "description": "детска соба 7 (кревет во ниша, работна маса); по исклучување од стр. 139",
+   "floor": "kat",
+   "hotspot_xz": [
+    1.26,
+    3.7
+   ],
+   "hotspot_y": 4.25,
+   "camera_xz": null,
+   "view_dir": null,
+   "position_source": "ознака на просторијата (нема позиција на камера во проектот)",
+   "image": "public/images/renders/detska-1-01.webp",
+   "thumb": "public/images/renders/thumbs/detska-1-01.webp"
+  },
+  {
+   "pdf_page": 61,
+   "room_id": "kat-7",
+   "gallery_category": "spalni",
+   "time_of_day": "day",
+   "confidence": "medium",
+   "description": "детска соба 7 (кревет во ниша, работна маса); по исклучување од стр. 139",
+   "floor": "kat",
+   "hotspot_xz": [
+    1.26,
+    3.7
+   ],
+   "hotspot_y": 4.25,
+   "camera_xz": null,
+   "view_dir": null,
+   "position_source": "ознака на просторијата (нема позиција на камера во проектот)",
+   "image": "public/images/renders/detska-1-02.webp",
+   "thumb": "public/images/renders/thumbs/detska-1-02.webp"
+  },
+  {
+   "pdf_page": 62,
+   "room_id": "kat-7",
+   "gallery_category": "spalni",
+   "time_of_day": "day",
+   "confidence": "medium",
+   "description": "детска соба 7 (кревет во ниша, работна маса); по исклучување од стр. 139",
+   "floor": "kat",
+   "hotspot_xz": [
+    1.26,
+    3.7
+   ],
+   "hotspot_y": 4.25,
+   "camera_xz": null,
+   "view_dir": null,
+   "position_source": "ознака на просторијата (нема позиција на камера во проектот)",
+   "image": "public/images/renders/detska-1-03.webp",
+   "thumb": "public/images/renders/thumbs/detska-1-03.webp"
+  },
+  {
+   "pdf_page": 63,
+   "room_id": "kat-7",
+   "gallery_category": "spalni",
+   "time_of_day": "day",
+   "confidence": "medium",
+   "description": "детска соба 7 (кревет во ниша, работна маса); по исклучување од стр. 139",
+   "floor": "kat",
+   "hotspot_xz": [
+    1.26,
+    3.7
+   ],
+   "hotspot_y": 4.25,
+   "camera_xz": null,
+   "view_dir": null,
+   "position_source": "ознака на просторијата (нема позиција на камера во проектот)",
+   "image": "public/images/renders/detska-1-04.webp",
+   "thumb": "public/images/renders/thumbs/detska-1-04.webp"
+  },
+  {
+   "pdf_page": 64,
+   "room_id": "kat-8",
+   "gallery_category": "spalni",
+   "time_of_day": "day",
+   "confidence": "high",
+   "description": "детска соба 8, кревет на галерија (детал стр. 139 го покажува истиот кревет со мече)",
+   "floor": "kat",
+   "hotspot_xz": [
+    5.11,
+    3.71
+   ],
+   "hotspot_y": 4.25,
+   "camera_xz": null,
+   "view_dir": null,
+   "position_source": "ознака на просторијата (нема позиција на камера во проектот)",
+   "image": "public/images/renders/detska-2-01.webp",
+   "thumb": "public/images/renders/thumbs/detska-2-01.webp"
+  },
+  {
+   "pdf_page": 65,
+   "room_id": "kat-8",
+   "gallery_category": "spalni",
+   "time_of_day": "day",
+   "confidence": "high",
+   "description": "детска соба 8, кревет на галерија (детал стр. 139 го покажува истиот кревет со мече)",
+   "floor": "kat",
+   "hotspot_xz": [
+    5.11,
+    3.71
+   ],
+   "hotspot_y": 4.25,
+   "camera_xz": null,
+   "view_dir": null,
+   "position_source": "ознака на просторијата (нема позиција на камера во проектот)",
+   "image": "public/images/renders/detska-2-02.webp",
+   "thumb": "public/images/renders/thumbs/detska-2-02.webp"
+  },
+  {
+   "pdf_page": 66,
+   "room_id": "kat-8",
+   "gallery_category": "spalni",
+   "time_of_day": "day",
+   "confidence": "high",
+   "description": "детска соба 8, кревет на галерија (детал стр. 139 го покажува истиот кревет со мече)",
+   "floor": "kat",
+   "hotspot_xz": [
+    5.11,
+    3.71
+   ],
+   "hotspot_y": 4.25,
+   "camera_xz": null,
+   "view_dir": null,
+   "position_source": "ознака на просторијата (нема позиција на камера во проектот)",
+   "image": "public/images/renders/detska-2-03.webp",
+   "thumb": "public/images/renders/thumbs/detska-2-03.webp"
+  },
+  {
+   "pdf_page": 67,
+   "room_id": "kat-8",
+   "gallery_category": "spalni",
+   "time_of_day": "day",
+   "confidence": "high",
+   "description": "детска соба 8, кревет на галерија (детал стр. 139 го покажува истиот кревет со мече)",
+   "floor": "kat",
+   "hotspot_xz": [
+    5.11,
+    3.71
+   ],
+   "hotspot_y": 4.25,
+   "camera_xz": null,
+   "view_dir": null,
+   "position_source": "ознака на просторијата (нема позиција на камера во проектот)",
+   "image": "public/images/renders/detska-2-04.webp",
+   "thumb": "public/images/renders/thumbs/detska-2-04.webp"
+  },
+  {
+   "pdf_page": 68,
+   "room_id": "prizemje-1",
+   "gallery_category": "dneven",
+   "time_of_day": "day",
+   "confidence": "low",
+   "description": "ходник (најверојатно приземје: мермерен под, поглед кон дневна/скали)",
+   "floor": "prizemje",
+   "hotspot_xz": [
+    4.24,
+    5.58
+   ],
+   "hotspot_y": 1.2,
+   "camera_xz": null,
+   "view_dir": null,
+   "position_source": "ознака на просторијата (нема позиција на камера во проектот)",
+   "image": "public/images/renders/hodnik-01.webp",
+   "thumb": "public/images/renders/thumbs/hodnik-01.webp"
+  },
+  {
+   "pdf_page": 69,
+   "room_id": "prizemje-1",
+   "gallery_category": "dneven",
+   "time_of_day": "day",
+   "confidence": "low",
+   "description": "ходник (најверојатно приземје: мермерен под, поглед кон дневна/скали)",
+   "floor": "prizemje",
+   "hotspot_xz": [
+    4.24,
+    5.58
+   ],
+   "hotspot_y": 1.2,
+   "camera_xz": null,
+   "view_dir": null,
+   "position_source": "ознака на просторијата (нема позиција на камера во проектот)",
+   "image": "public/images/renders/hodnik-02.webp",
+   "thumb": "public/images/renders/thumbs/hodnik-02.webp"
+  },
+  {
+   "pdf_page": 70,
+   "room_id": "prizemje-2",
+   "gallery_category": "dneven",
+   "time_of_day": "day",
+   "confidence": "medium",
+   "description": "скалишно јадро",
+   "floor": "prizemje",
+   "hotspot_xz": [
+    8.3,
+    9.47
+   ],
+   "hotspot_y": 1.2,
+   "camera_xz": null,
+   "view_dir": null,
+   "position_source": "ознака на просторијата (нема позиција на камера во проектот)",
+   "image": "public/images/renders/skali-01.webp",
+   "thumb": "public/images/renders/thumbs/skali-01.webp"
+  },
+  {
+   "pdf_page": 71,
+   "room_id": "prizemje-1",
+   "gallery_category": "dneven",
+   "time_of_day": "day",
+   "confidence": "low",
+   "description": "ходник (најверојатно приземје: мермерен под, поглед кон дневна/скали)",
+   "floor": "prizemje",
+   "hotspot_xz": [
+    4.24,
+    5.58
+   ],
+   "hotspot_y": 1.2,
+   "camera_xz": null,
+   "view_dir": null,
+   "position_source": "ознака на просторијата (нема позиција на камера во проектот)",
+   "image": "public/images/renders/hodnik-03.webp",
+   "thumb": "public/images/renders/thumbs/hodnik-03.webp"
+  },
+  {
+   "pdf_page": 72,
+   "room_id": "prizemje-1",
+   "gallery_category": "dneven",
+   "time_of_day": "day",
+   "confidence": "medium",
+   "description": "влезен хол со влезна врата",
+   "floor": "prizemje",
+   "hotspot_xz": [
+    4.24,
+    5.58
+   ],
+   "hotspot_y": 1.2,
+   "camera_xz": null,
+   "view_dir": null,
+   "position_source": "ознака на просторијата (нема позиција на камера во проектот)",
+   "image": "public/images/renders/vlezen-hol-01.webp",
+   "thumb": "public/images/renders/thumbs/vlezen-hol-01.webp"
+  },
+  {
+   "pdf_page": 73,
+   "room_id": "kat-1",
+   "gallery_category": "spalni",
+   "time_of_day": "day",
+   "confidence": "low",
+   "description": "ходник/подест на кат (претпоставка)",
+   "floor": "kat",
+   "hotspot_xz": [
+    3.81,
+    5.49
+   ],
+   "hotspot_y": 4.25,
+   "camera_xz": null,
+   "view_dir": null,
+   "position_source": "ознака на просторијата (нема позиција на камера во проектот)",
+   "image": "public/images/renders/hodnik-kat-01.webp",
+   "thumb": "public/images/renders/thumbs/hodnik-kat-01.webp"
+  },
+  {
+   "pdf_page": 74,
+   "room_id": "kat-1",
+   "gallery_category": "spalni",
+   "time_of_day": "day",
+   "confidence": "low",
+   "description": "ходник/подест на кат (претпоставка)",
+   "floor": "kat",
+   "hotspot_xz": [
+    3.81,
+    5.49
+   ],
+   "hotspot_y": 4.25,
+   "camera_xz": null,
+   "view_dir": null,
+   "position_source": "ознака на просторијата (нема позиција на камера во проектот)",
+   "image": "public/images/renders/hodnik-kat-02.webp",
+   "thumb": "public/images/renders/thumbs/hodnik-kat-02.webp"
+  },
+  {
+   "pdf_page": 75,
+   "room_id": "kat-1",
+   "gallery_category": "spalni",
+   "time_of_day": "day",
+   "confidence": "low",
+   "description": "ходник/подест на кат (претпоставка)",
+   "floor": "kat",
+   "hotspot_xz": [
+    3.81,
+    5.49
+   ],
+   "hotspot_y": 4.25,
+   "camera_xz": null,
+   "view_dir": null,
+   "position_source": "ознака на просторијата (нема позиција на камера во проектот)",
+   "image": "public/images/renders/hodnik-kat-03.webp",
+   "thumb": "public/images/renders/thumbs/hodnik-kat-03.webp"
+  },
+  {
+   "pdf_page": 76,
+   "room_id": "prizemje-2",
+   "gallery_category": "dneven",
+   "time_of_day": "day",
+   "confidence": "medium",
+   "description": "скалишно јадро",
+   "floor": "prizemje",
+   "hotspot_xz": [
+    8.3,
+    9.47
+   ],
+   "hotspot_y": 1.2,
+   "camera_xz": null,
+   "view_dir": null,
+   "position_source": "ознака на просторијата (нема позиција на камера во проектот)",
+   "image": "public/images/renders/skali-02.webp",
+   "thumb": "public/images/renders/thumbs/skali-02.webp"
+  },
+  {
+   "pdf_page": 77,
+   "room_id": "prizemje-1",
+   "gallery_category": "dneven",
+   "time_of_day": "day",
+   "confidence": "low",
+   "description": "ходник (најверојатно приземје: мермерен под, поглед кон дневна/скали)",
+   "floor": "prizemje",
+   "hotspot_xz": [
+    4.24,
+    5.58
+   ],
+   "hotspot_y": 1.2,
+   "camera_xz": null,
+   "view_dir": null,
+   "position_source": "ознака на просторијата (нема позиција на камера во проектот)",
+   "image": "public/images/renders/hodnik-04.webp",
+   "thumb": "public/images/renders/thumbs/hodnik-04.webp"
+  },
+  {
+   "pdf_page": 78,
+   "room_id": "prizemje-1",
+   "gallery_category": "dneven",
+   "time_of_day": "day",
+   "confidence": "low",
+   "description": "ходник (најверојатно приземје: мермерен под, поглед кон дневна/скали)",
+   "floor": "prizemje",
+   "hotspot_xz": [
+    4.24,
+    5.58
+   ],
+   "hotspot_y": 1.2,
+   "camera_xz": null,
+   "view_dir": null,
+   "position_source": "ознака на просторијата (нема позиција на камера во проектот)",
+   "image": "public/images/renders/hodnik-05.webp",
+   "thumb": "public/images/renders/thumbs/hodnik-05.webp"
+  },
+  {
+   "pdf_page": 79,
+   "room_id": "kat-4",
+   "gallery_category": "banji",
+   "time_of_day": "day",
+   "confidence": "high",
+   "description": "просторија за када со камин (самостојна када)",
+   "floor": "kat",
+   "hotspot_xz": [
+    12.0,
+    7.36
+   ],
+   "hotspot_y": 4.25,
+   "camera_xz": null,
+   "view_dir": null,
+   "position_source": "ознака на просторијата (нема позиција на камера во проектот)",
+   "image": "public/images/renders/soba-so-kada-01.webp",
+   "thumb": "public/images/renders/thumbs/soba-so-kada-01.webp"
+  },
+  {
+   "pdf_page": 80,
+   "room_id": "kat-4",
+   "gallery_category": "banji",
+   "time_of_day": "day",
+   "confidence": "high",
+   "description": "просторија за када со камин (самостојна када)",
+   "floor": "kat",
+   "hotspot_xz": [
+    12.0,
+    7.36
+   ],
+   "hotspot_y": 4.25,
+   "camera_xz": null,
+   "view_dir": null,
+   "position_source": "ознака на просторијата (нема позиција на камера во проектот)",
+   "image": "public/images/renders/soba-so-kada-02.webp",
+   "thumb": "public/images/renders/thumbs/soba-so-kada-02.webp"
+  },
+  {
+   "pdf_page": 81,
+   "room_id": "kat-4",
+   "gallery_category": "banji",
+   "time_of_day": "day",
+   "confidence": "high",
+   "description": "просторија за када со камин (самостојна када)",
+   "floor": "kat",
+   "hotspot_xz": [
+    12.0,
+    7.36
+   ],
+   "hotspot_y": 4.25,
+   "camera_xz": null,
+   "view_dir": null,
+   "position_source": "ознака на просторијата (нема позиција на камера во проектот)",
+   "image": "public/images/renders/soba-so-kada-03.webp",
+   "thumb": "public/images/renders/thumbs/soba-so-kada-03.webp"
+  },
+  {
+   "pdf_page": 82,
+   "room_id": "kat-3",
+   "gallery_category": "spalni",
+   "time_of_day": "day",
+   "confidence": "high",
+   "description": "главна спална соба",
+   "floor": "kat",
+   "hotspot_xz": [
+    11.57,
+    3.97
+   ],
+   "hotspot_y": 4.25,
+   "camera_xz": null,
+   "view_dir": null,
+   "position_source": "ознака на просторијата (нема позиција на камера во проектот)",
+   "image": "public/images/renders/spalna-01.webp",
+   "thumb": "public/images/renders/thumbs/spalna-01.webp"
+  },
+  {
+   "pdf_page": 83,
+   "room_id": "kat-3",
+   "gallery_category": "spalni",
+   "time_of_day": "day",
+   "confidence": "high",
+   "description": "главна спална соба",
+   "floor": "kat",
+   "hotspot_xz": [
+    11.57,
+    3.97
+   ],
+   "hotspot_y": 4.25,
+   "camera_xz": null,
+   "view_dir": null,
+   "position_source": "ознака на просторијата (нема позиција на камера во проектот)",
+   "image": "public/images/renders/spalna-02.webp",
+   "thumb": "public/images/renders/thumbs/spalna-02.webp"
+  },
+  {
+   "pdf_page": 84,
+   "room_id": "kat-3",
+   "gallery_category": "spalni",
+   "time_of_day": "day",
+   "confidence": "high",
+   "description": "главна спална соба",
+   "floor": "kat",
+   "hotspot_xz": [
+    11.57,
+    3.97
+   ],
+   "hotspot_y": 4.25,
+   "camera_xz": null,
+   "view_dir": null,
+   "position_source": "ознака на просторијата (нема позиција на камера во проектот)",
+   "image": "public/images/renders/spalna-03.webp",
+   "thumb": "public/images/renders/thumbs/spalna-03.webp"
+  },
+  {
+   "pdf_page": 85,
+   "room_id": "kat-3",
+   "gallery_category": "spalni",
+   "time_of_day": "day",
+   "confidence": "high",
+   "description": "главна спална соба",
+   "floor": "kat",
+   "hotspot_xz": [
+    11.57,
+    3.97
+   ],
+   "hotspot_y": 4.25,
+   "camera_xz": null,
+   "view_dir": null,
+   "position_source": "ознака на просторијата (нема позиција на камера во проектот)",
+   "image": "public/images/renders/spalna-04.webp",
+   "thumb": "public/images/renders/thumbs/spalna-04.webp"
+  },
+  {
+   "pdf_page": 86,
+   "room_id": "kat-4",
+   "gallery_category": "banji",
+   "time_of_day": "evening",
+   "confidence": "high",
+   "description": "просторија за када, вечер",
+   "floor": "kat",
+   "hotspot_xz": [
+    12.0,
+    7.36
+   ],
+   "hotspot_y": 4.25,
+   "camera_xz": null,
+   "view_dir": null,
+   "position_source": "ознака на просторијата (нема позиција на камера во проектот)",
+   "image": "public/images/renders/soba-so-kada-vecer-01.webp",
+   "thumb": "public/images/renders/thumbs/soba-so-kada-vecer-01.webp"
+  },
+  {
+   "pdf_page": 87,
+   "room_id": "kat-4",
+   "gallery_category": "banji",
+   "time_of_day": "evening",
+   "confidence": "high",
+   "description": "просторија за када, вечер",
+   "floor": "kat",
+   "hotspot_xz": [
+    12.0,
+    7.36
+   ],
+   "hotspot_y": 4.25,
+   "camera_xz": null,
+   "view_dir": null,
+   "position_source": "ознака на просторијата (нема позиција на камера во проектот)",
+   "image": "public/images/renders/soba-so-kada-vecer-02.webp",
+   "thumb": "public/images/renders/thumbs/soba-so-kada-vecer-02.webp"
+  },
+  {
+   "pdf_page": 88,
+   "room_id": "kat-3",
+   "gallery_category": "spalni",
+   "time_of_day": "evening",
+   "confidence": "high",
+   "description": "главна спална соба, вечер",
+   "floor": "kat",
+   "hotspot_xz": [
+    11.57,
+    3.97
+   ],
+   "hotspot_y": 4.25,
+   "camera_xz": null,
+   "view_dir": null,
+   "position_source": "ознака на просторијата (нема позиција на камера во проектот)",
+   "image": "public/images/renders/spalna-vecer-01.webp",
+   "thumb": "public/images/renders/thumbs/spalna-vecer-01.webp"
+  },
+  {
+   "pdf_page": 89,
+   "room_id": "kat-3",
+   "gallery_category": "spalni",
+   "time_of_day": "evening",
+   "confidence": "high",
+   "description": "главна спална соба, вечер",
+   "floor": "kat",
+   "hotspot_xz": [
+    11.57,
+    3.97
+   ],
+   "hotspot_y": 4.25,
+   "camera_xz": null,
+   "view_dir": null,
+   "position_source": "ознака на просторијата (нема позиција на камера во проектот)",
+   "image": "public/images/renders/spalna-vecer-02.webp",
+   "thumb": "public/images/renders/thumbs/spalna-vecer-02.webp"
+  },
+  {
+   "pdf_page": 90,
+   "room_id": "kat-5",
+   "gallery_category": "spalni",
+   "time_of_day": "day",
+   "confidence": "high",
+   "description": "гардеробер (walk-in)",
+   "floor": "kat",
+   "hotspot_xz": [
+    7.11,
+    1.95
+   ],
+   "hotspot_y": 4.25,
+   "camera_xz": null,
+   "view_dir": null,
+   "position_source": "ознака на просторијата (нема позиција на камера во проектот)",
+   "image": "public/images/renders/garderober-01.webp",
+   "thumb": "public/images/renders/thumbs/garderober-01.webp"
+  },
+  {
+   "pdf_page": 91,
+   "room_id": "kat-5",
+   "gallery_category": "spalni",
+   "time_of_day": "day",
+   "confidence": "high",
+   "description": "гардеробер (walk-in)",
+   "floor": "kat",
+   "hotspot_xz": [
+    7.11,
+    1.95
+   ],
+   "hotspot_y": 4.25,
+   "camera_xz": null,
+   "view_dir": null,
+   "position_source": "ознака на просторијата (нема позиција на камера во проектот)",
+   "image": "public/images/renders/garderober-02.webp",
+   "thumb": "public/images/renders/thumbs/garderober-02.webp"
+  },
+  {
+   "pdf_page": 92,
+   "room_id": "suteren-6",
+   "gallery_category": "velnes_zabava",
+   "time_of_day": "day",
+   "confidence": "high",
+   "description": "сауна и предпростор",
+   "floor": "suteren",
+   "hotspot_xz": [
+    4.01,
+    8.52
+   ],
+   "hotspot_y": -1.63,
+   "camera_xz": null,
+   "view_dir": null,
+   "position_source": "ознака на просторијата (нема позиција на камера во проектот)",
+   "image": "public/images/renders/sauna-01.webp",
+   "thumb": "public/images/renders/thumbs/sauna-01.webp"
+  },
+  {
+   "pdf_page": 93,
+   "room_id": "suteren-6",
+   "gallery_category": "velnes_zabava",
+   "time_of_day": "day",
+   "confidence": "high",
+   "description": "сауна и предпростор",
+   "floor": "suteren",
+   "hotspot_xz": [
+    4.01,
+    8.52
+   ],
+   "hotspot_y": -1.63,
+   "camera_xz": null,
+   "view_dir": null,
+   "position_source": "ознака на просторијата (нема позиција на камера во проектот)",
+   "image": "public/images/renders/sauna-02.webp",
+   "thumb": "public/images/renders/thumbs/sauna-02.webp"
+  },
+  {
+   "pdf_page": 94,
+   "room_id": "prizemje-6",
+   "gallery_category": "dneven",
+   "time_of_day": "day",
+   "confidence": "medium",
+   "description": "шпајз",
+   "floor": "prizemje",
+   "hotspot_xz": [
+    9.98,
+    10.35
+   ],
+   "hotspot_y": 1.2,
+   "camera_xz": null,
+   "view_dir": null,
+   "position_source": "ознака на просторијата (нема позиција на камера во проектот)",
+   "image": "public/images/renders/shpajz-01.webp",
+   "thumb": "public/images/renders/thumbs/shpajz-01.webp"
+  },
+  {
+   "pdf_page": 95,
+   "room_id": "kat-10",
+   "gallery_category": "banji",
+   "time_of_day": "day",
+   "confidence": "medium",
+   "description": "утилити (перална, сушара)",
+   "floor": "kat",
+   "hotspot_xz": [
+    4.23,
+    7.19
+   ],
+   "hotspot_y": 4.25,
+   "camera_xz": null,
+   "view_dir": null,
+   "position_source": "ознака на просторијата (нема позиција на камера во проектот)",
+   "image": "public/images/renders/utiliti-01.webp",
+   "thumb": "public/images/renders/thumbs/utiliti-01.webp"
+  },
+  {
+   "pdf_page": 96,
+   "room_id": "kat-10",
+   "gallery_category": "banji",
+   "time_of_day": "day",
+   "confidence": "medium",
+   "description": "утилити (перална, сушара)",
+   "floor": "kat",
+   "hotspot_xz": [
+    4.23,
+    7.19
+   ],
+   "hotspot_y": 4.25,
+   "camera_xz": null,
+   "view_dir": null,
+   "position_source": "ознака на просторијата (нема позиција на камера во проектот)",
+   "image": "public/images/renders/utiliti-02.webp",
+   "thumb": "public/images/renders/thumbs/utiliti-02.webp"
+  },
+  {
+   "pdf_page": 97,
+   "room_id": null,
+   "gallery_category": "banji",
+   "time_of_day": "day",
+   "confidence": "low",
+   "description": "бањи во ист стил — не може сигурно да се одреди која (тоалет приземје / бања 6 / бања 9 на кат)",
+   "floor": null,
+   "hotspot_xz": null,
+   "camera_xz": null,
+   "view_dir": null,
+   "position_source": "непознато — прашање до сопственикот",
+   "image": "public/images/renders/banja-01.webp",
+   "thumb": "public/images/renders/thumbs/banja-01.webp"
+  },
+  {
+   "pdf_page": 98,
+   "room_id": null,
+   "gallery_category": "banji",
+   "time_of_day": "day",
+   "confidence": "low",
+   "description": "бањи во ист стил — не може сигурно да се одреди која (тоалет приземје / бања 6 / бања 9 на кат)",
+   "floor": null,
+   "hotspot_xz": null,
+   "camera_xz": null,
+   "view_dir": null,
+   "position_source": "непознато — прашање до сопственикот",
+   "image": "public/images/renders/banja-02.webp",
+   "thumb": "public/images/renders/thumbs/banja-02.webp"
+  },
+  {
+   "pdf_page": 99,
+   "room_id": null,
+   "gallery_category": "banji",
+   "time_of_day": "day",
+   "confidence": "low",
+   "description": "бањи во ист стил — не може сигурно да се одреди која (тоалет приземје / бања 6 / бања 9 на кат)",
+   "floor": null,
+   "hotspot_xz": null,
+   "camera_xz": null,
+   "view_dir": null,
+   "position_source": "непознато — прашање до сопственикот",
+   "image": "public/images/renders/banja-03.webp",
+   "thumb": "public/images/renders/thumbs/banja-03.webp"
+  },
+  {
+   "pdf_page": 100,
+   "room_id": null,
+   "gallery_category": "banji",
+   "time_of_day": "day",
+   "confidence": "low",
+   "description": "бањи во ист стил — не може сигурно да се одреди која (тоалет приземје / бања 6 / бања 9 на кат)",
+   "floor": null,
+   "hotspot_xz": null,
+   "camera_xz": null,
+   "view_dir": null,
+   "position_source": "непознато — прашање до сопственикот",
+   "image": "public/images/renders/banja-04.webp",
+   "thumb": "public/images/renders/thumbs/banja-04.webp"
+  },
+  {
+   "pdf_page": 101,
+   "room_id": null,
+   "gallery_category": "banji",
+   "time_of_day": "day",
+   "confidence": "low",
+   "description": "бањи во ист стил — не може сигурно да се одреди која (тоалет приземје / бања 6 / бања 9 на кат)",
+   "floor": null,
+   "hotspot_xz": null,
+   "camera_xz": null,
+   "view_dir": null,
+   "position_source": "непознато — прашање до сопственикот",
+   "image": "public/images/renders/banja-05.webp",
+   "thumb": "public/images/renders/thumbs/banja-05.webp"
+  },
+  {
+   "pdf_page": 102,
+   "room_id": null,
+   "gallery_category": "banji",
+   "time_of_day": "day",
+   "confidence": "low",
+   "description": "бањи во ист стил — не може сигурно да се одреди која (тоалет приземје / бања 6 / бања 9 на кат)",
+   "floor": null,
+   "hotspot_xz": null,
+   "camera_xz": null,
+   "view_dir": null,
+   "position_source": "непознато — прашање до сопственикот",
+   "image": "public/images/renders/banja-06.webp",
+   "thumb": "public/images/renders/thumbs/banja-06.webp"
+  },
+  {
+   "pdf_page": 103,
+   "room_id": null,
+   "gallery_category": "banji",
+   "time_of_day": "day",
+   "confidence": "low",
+   "description": "бањи во ист стил — не може сигурно да се одреди која (тоалет приземје / бања 6 / бања 9 на кат)",
+   "floor": null,
+   "hotspot_xz": null,
+   "camera_xz": null,
+   "view_dir": null,
+   "position_source": "непознато — прашање до сопственикот",
+   "image": "public/images/renders/banja-07.webp",
+   "thumb": "public/images/renders/thumbs/banja-07.webp"
+  },
+  {
+   "pdf_page": 104,
+   "room_id": null,
+   "gallery_category": "banji",
+   "time_of_day": "day",
+   "confidence": "low",
+   "description": "бањи во ист стил — не може сигурно да се одреди која (тоалет приземје / бања 6 / бања 9 на кат)",
+   "floor": null,
+   "hotspot_xz": null,
+   "camera_xz": null,
+   "view_dir": null,
+   "position_source": "непознато — прашање до сопственикот",
+   "image": "public/images/renders/banja-08.webp",
+   "thumb": "public/images/renders/thumbs/banja-08.webp"
+  },
+  {
+   "pdf_page": 105,
+   "room_id": "suteren-5",
+   "gallery_category": "banji",
+   "time_of_day": "day",
+   "confidence": "medium",
+   "description": "бања со широк прозорец под плафон (одговара на 180/60, П=190 во сутерен)",
+   "floor": "suteren",
+   "hotspot_xz": [
+    1.78,
+    6.0
+   ],
+   "hotspot_y": -1.63,
+   "camera_xz": null,
+   "view_dir": null,
+   "position_source": "ознака на просторијата (нема позиција на камера во проектот)",
+   "image": "public/images/renders/banja-suteren-01.webp",
+   "thumb": "public/images/renders/thumbs/banja-suteren-01.webp"
+  },
+  {
+   "pdf_page": 106,
+   "room_id": "exterior",
+   "gallery_category": "eksterier_den",
+   "time_of_day": "day",
+   "confidence": "medium",
+   "description": "фасада, поглед: запад, од улица (челно)",
+   "floor": null,
+   "hotspot_xz": null,
+   "camera_xz": null,
+   "view_dir": null,
+   "position_source": "општ поглед на фасада; камерата не е обележана на стр. 30",
+   "image": "public/images/renders/fasada-den-01.webp",
+   "thumb": "public/images/renders/thumbs/fasada-den-01.webp"
+  },
+  {
+   "pdf_page": 107,
+   "room_id": "exterior",
+   "gallery_category": "eksterier_den",
+   "time_of_day": "day",
+   "confidence": "medium",
+   "description": "фасада, поглед: северозапад, од улица",
+   "floor": null,
+   "hotspot_xz": null,
+   "camera_xz": null,
+   "view_dir": null,
+   "position_source": "општ поглед на фасада; камерата не е обележана на стр. 30",
+   "image": "public/images/renders/fasada-den-02.webp",
+   "thumb": "public/images/renders/thumbs/fasada-den-02.webp"
+  },
+  {
+   "pdf_page": 108,
+   "room_id": "exterior",
+   "gallery_category": "eksterier_den",
+   "time_of_day": "day",
+   "confidence": "medium",
+   "description": "фасада, поглед: запад-југ, гаража одблизу",
+   "floor": null,
+   "hotspot_xz": null,
+   "camera_xz": null,
+   "view_dir": null,
+   "position_source": "општ поглед на фасада; камерата не е обележана на стр. 30",
+   "image": "public/images/renders/fasada-den-03.webp",
+   "thumb": "public/images/renders/thumbs/fasada-den-03.webp"
+  },
+  {
+   "pdf_page": 109,
+   "room_id": "exterior",
+   "gallery_category": "eksterier_den",
+   "time_of_day": "day",
+   "confidence": "medium",
+   "description": "фасада, поглед: југоисток, од дворот",
+   "floor": null,
+   "hotspot_xz": null,
+   "camera_xz": null,
+   "view_dir": null,
+   "position_source": "општ поглед на фасада; камерата не е обележана на стр. 30",
+   "image": "public/images/renders/fasada-den-04.webp",
+   "thumb": "public/images/renders/thumbs/fasada-den-04.webp"
+  },
+  {
+   "pdf_page": 110,
+   "room_id": "exterior",
+   "gallery_category": "eksterier_den",
+   "time_of_day": "day",
+   "confidence": "medium",
+   "description": "фасада, поглед: исток, кон дворот",
+   "floor": null,
+   "hotspot_xz": null,
+   "camera_xz": null,
+   "view_dir": null,
+   "position_source": "општ поглед на фасада; камерата не е обележана на стр. 30",
+   "image": "public/images/renders/fasada-den-05.webp",
+   "thumb": "public/images/renders/thumbs/fasada-den-05.webp"
+  },
+  {
+   "pdf_page": 111,
+   "room_id": "exterior",
+   "gallery_category": "eksterier_den",
+   "time_of_day": "day",
+   "confidence": "medium",
+   "description": "фасада, поглед: североисток",
+   "floor": null,
+   "hotspot_xz": null,
+   "camera_xz": null,
+   "view_dir": null,
+   "position_source": "општ поглед на фасада; камерата не е обележана на стр. 30",
+   "image": "public/images/renders/fasada-den-06.webp",
+   "thumb": "public/images/renders/thumbs/fasada-den-06.webp"
+  },
+  {
+   "pdf_page": 112,
+   "room_id": "exterior",
+   "gallery_category": "eksterier_nok",
+   "time_of_day": "night",
+   "confidence": "medium",
+   "description": "фасада, поглед: запад, од улица (челно)",
+   "floor": null,
+   "hotspot_xz": null,
+   "camera_xz": null,
+   "view_dir": null,
+   "position_source": "општ поглед на фасада; камерата не е обележана на стр. 30",
+   "image": "public/images/renders/fasada-nok-01.webp",
+   "thumb": "public/images/renders/thumbs/fasada-nok-01.webp"
+  },
+  {
+   "pdf_page": 113,
+   "room_id": "exterior",
+   "gallery_category": "eksterier_nok",
+   "time_of_day": "night",
+   "confidence": "medium",
+   "description": "фасада, поглед: северозапад, од улица",
+   "floor": null,
+   "hotspot_xz": null,
+   "camera_xz": null,
+   "view_dir": null,
+   "position_source": "општ поглед на фасада; камерата не е обележана на стр. 30",
+   "image": "public/images/renders/fasada-nok-02.webp",
+   "thumb": "public/images/renders/thumbs/fasada-nok-02.webp"
+  },
+  {
+   "pdf_page": 114,
+   "room_id": "exterior",
+   "gallery_category": "eksterier_nok",
+   "time_of_day": "night",
+   "confidence": "medium",
+   "description": "фасада, поглед: запад-југ, гаража одблизу",
+   "floor": null,
+   "hotspot_xz": null,
+   "camera_xz": null,
+   "view_dir": null,
+   "position_source": "општ поглед на фасада; камерата не е обележана на стр. 30",
+   "image": "public/images/renders/fasada-nok-03.webp",
+   "thumb": "public/images/renders/thumbs/fasada-nok-03.webp"
+  },
+  {
+   "pdf_page": 115,
+   "room_id": "exterior",
+   "gallery_category": "eksterier_nok",
+   "time_of_day": "night",
+   "confidence": "medium",
+   "description": "фасада, поглед: југоисток, од дворот",
+   "floor": null,
+   "hotspot_xz": null,
+   "camera_xz": null,
+   "view_dir": null,
+   "position_source": "општ поглед на фасада; камерата не е обележана на стр. 30",
+   "image": "public/images/renders/fasada-nok-04.webp",
+   "thumb": "public/images/renders/thumbs/fasada-nok-04.webp"
+  },
+  {
+   "pdf_page": 116,
+   "room_id": "exterior",
+   "gallery_category": "eksterier_nok",
+   "time_of_day": "night",
+   "confidence": "medium",
+   "description": "фасада, поглед: исток, кон дворот",
+   "floor": null,
+   "hotspot_xz": null,
+   "camera_xz": null,
+   "view_dir": null,
+   "position_source": "општ поглед на фасада; камерата не е обележана на стр. 30",
+   "image": "public/images/renders/fasada-nok-05.webp",
+   "thumb": "public/images/renders/thumbs/fasada-nok-05.webp"
+  },
+  {
+   "pdf_page": 117,
+   "room_id": "exterior",
+   "gallery_category": "eksterier_nok",
+   "time_of_day": "night",
+   "confidence": "medium",
+   "description": "фасада, поглед: североисток",
+   "floor": null,
+   "hotspot_xz": null,
+   "camera_xz": null,
+   "view_dir": null,
+   "position_source": "општ поглед на фасада; камерата не е обележана на стр. 30",
+   "image": "public/images/renders/fasada-nok-06.webp",
+   "thumb": "public/images/renders/thumbs/fasada-nok-06.webp"
+  },
+  {
+   "pdf_page": 118,
+   "room_id": "yard",
+   "gallery_category": "dvor",
+   "time_of_day": "night",
+   "confidence": "medium",
+   "description": "жардиниера со маслинка и тревник, северна страна",
+   "floor": "site",
+   "camera_id": "C1",
+   "camera_xz": [
+    -0.25,
+    0.2
+   ],
+   "hotspot_xz": [
+    -0.25,
+    0.2
+   ],
+   "view_dir": [
+    -0.791,
+    0.611
+   ],
+   "position_source": "стр. 30, СИ агол на терасата со плочки (пред соба за забава) (поврзувањето со стрелката е предлог)",
+   "image": "public/images/renders/dvor-nok-01.webp",
+   "thumb": "public/images/renders/thumbs/dvor-nok-01.webp"
+  },
+  {
+   "pdf_page": 119,
+   "room_id": "yard",
+   "gallery_category": "dvor",
+   "time_of_day": "night",
+   "confidence": "medium",
+   "description": "лаунж со огниште на терасата",
+   "floor": "site",
+   "camera_id": "C6",
+   "camera_xz": [
+    13.64,
+    -0.15
+   ],
+   "hotspot_xz": [
+    13.64,
+    -0.15
+   ],
+   "view_dir": [
+    -0.881,
+    -0.472
+   ],
+   "position_source": "стр. 30, ЈИ агол на терасата со плочки (поврзувањето со стрелката е предлог)",
+   "image": "public/images/renders/dvor-nok-02.webp",
+   "thumb": "public/images/renders/thumbs/dvor-nok-02.webp"
+  },
+  {
+   "pdf_page": 120,
+   "room_id": "yard",
+   "gallery_category": "dvor",
+   "time_of_day": "night",
+   "confidence": "medium",
+   "description": "пергола / летниковец со трпезарија",
+   "floor": "site",
+   "camera_id": "C5",
+   "camera_xz": [
+    14.92,
+    4.44
+   ],
+   "hotspot_xz": [
+    14.92,
+    4.44
+   ],
+   "view_dir": [
+    0.266,
+    -0.964
+   ],
+   "position_source": "стр. 30, на терасата (ознака „на тераса“), до скалите кон перголата (поврзувањето со стрелката е предлог)",
+   "image": "public/images/renders/dvor-nok-03.webp",
+   "thumb": "public/images/renders/thumbs/dvor-nok-03.webp"
+  },
+  {
+   "pdf_page": 121,
+   "room_id": "yard",
+   "gallery_category": "dvor",
+   "time_of_day": "night",
+   "confidence": "low",
+   "description": "лаунж со огниште, поглед кон перголата",
+   "floor": "site",
+   "camera_id": null,
+   "camera_xz": null,
+   "hotspot_xz": null,
+   "view_dir": null,
+   "position_source": "не е сигурно која камера",
+   "image": "public/images/renders/dvor-nok-04.webp",
+   "thumb": "public/images/renders/thumbs/dvor-nok-04.webp"
+  },
+  {
+   "pdf_page": 122,
+   "room_id": "yard",
+   "gallery_category": "dvor",
+   "time_of_day": "night",
+   "confidence": "low",
+   "description": "пергола / летниковец",
+   "floor": "site",
+   "camera_id": "C6",
+   "camera_xz": [
+    13.64,
+    -0.15
+   ],
+   "hotspot_xz": [
+    13.64,
+    -0.15
+   ],
+   "view_dir": [
+    0.356,
+    -0.934
+   ],
+   "position_source": "стр. 30, ЈИ агол на терасата со плочки (поврзувањето со стрелката е предлог)",
+   "image": "public/images/renders/dvor-nok-05.webp",
+   "thumb": "public/images/renders/thumbs/dvor-nok-05.webp"
+  },
+  {
+   "pdf_page": 123,
+   "room_id": "yard",
+   "gallery_category": "dvor",
+   "time_of_day": "night",
+   "confidence": "low",
+   "description": "скали во дворот со каскадни жива ограда",
+   "floor": "site",
+   "camera_id": "C4",
+   "camera_xz": [
+    14.53,
+    8.9
+   ],
+   "hotspot_xz": [
+    14.53,
+    8.9
+   ],
+   "view_dir": [
+    -0.575,
+    0.818
+   ],
+   "position_source": "стр. 30, ЈЗ агол на куќата, кон јужниот двор (поврзувањето со стрелката е предлог)",
+   "image": "public/images/renders/dvor-nok-06.webp",
+   "thumb": "public/images/renders/thumbs/dvor-nok-06.webp"
+  },
+  {
+   "pdf_page": 124,
+   "room_id": "yard",
+   "gallery_category": "dvor",
+   "time_of_day": "night",
+   "confidence": "medium",
+   "description": "јужен двор со палми, поглед одозгора",
+   "floor": "site",
+   "camera_id": "C4",
+   "camera_xz": [
+    14.53,
+    8.9
+   ],
+   "hotspot_xz": [
+    14.53,
+    8.9
+   ],
+   "view_dir": [
+    0.81,
+    0.587
+   ],
+   "position_source": "стр. 30, ЈЗ агол на куќата, кон јужниот двор (поврзувањето со стрелката е предлог)",
+   "image": "public/images/renders/dvor-nok-07.webp",
+   "thumb": "public/images/renders/thumbs/dvor-nok-07.webp"
+  },
+  {
+   "pdf_page": 125,
+   "room_id": "yard",
+   "gallery_category": "dvor",
+   "time_of_day": "night",
+   "confidence": "medium",
+   "description": "влезна порта и патека (бр. на куќа видлив на рендерот)",
+   "floor": "site",
+   "camera_id": "C2",
+   "camera_xz": [
+    3.0,
+    13.1
+   ],
+   "hotspot_xz": [
+    3.0,
+    13.1
+   ],
+   "view_dir": [
+    0.092,
+    0.996
+   ],
+   "position_source": "стр. 30, агол на гаражата кон улица (поврзувањето со стрелката е предлог)",
+   "image": "public/images/renders/dvor-nok-08.webp",
+   "thumb": "public/images/renders/thumbs/dvor-nok-08.webp"
+  }
+ ],
+ "other_sources": {
+  "Проект верзија 5 (ФАСАДА И ДВОР).pdf": "стр. 1-21 = истите надворешни рендери (2400x1600), стр. 20 е можеби дополнителен (жардиниера со палма кај влезот); стр. 22 = поглед одозгора на парцелата 11844x8375 (корисно како подлога за дворот)",
+  "Јован визуелизација.pdf": "37 квадратни слики 1500x1500 — исечоци/варијанти на ентериерните рендери; дупликати ќе се отстранат во Фаза 2",
+  "R1-R7.jpg": "се проверуваат во Фаза 2",
+  "predna realna.png, predna realna od daleko.png": "реални фотографии на предната фасада"
+ }
+}

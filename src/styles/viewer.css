@@ -1,0 +1,92 @@
+/* 3D прегледувач: целиот екран, контроли во стаклени „хапчиња“ */
+.v-ui [hidden] { display: none !important; }
+.v3d { position: fixed; inset: 0; z-index: 950; background: #101114; color: #f3efe8;
+  font-family: var(--font-body, 'Inter', system-ui, sans-serif); user-select: none; -webkit-user-select: none; }
+.v-canvas { display: block; width: 100%; height: 100%; touch-action: none; outline: none; }
+.v-ui { position: absolute; inset: 0; pointer-events: none; }
+.v-ui button, .v-ui input, .v-ui .v-joy { pointer-events: auto; }
+.v-ui button { font: inherit; color: inherit; cursor: pointer; border: 0; }
+.v-ui button:focus-visible { outline: 2px solid #d8b98a; outline-offset: 2px; }
+
+.v-top { position: absolute; top: 14px; left: 14px; right: 14px; display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; }
+.v-modes, .v-floors, .v-tour-btns { display: flex; gap: 4px; padding: 4px; border-radius: 999px;
+  background: rgba(20, 20, 24, .55); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); box-shadow: 0 6px 24px rgba(0,0,0,.25); }
+.v-modes button, .v-floors button, .v-tour-btns button { background: transparent; padding: 9px 16px; border-radius: 999px; font-size: 14px; letter-spacing: .02em; transition: background .2s, color .2s; white-space: nowrap; }
+.v-modes button:hover, .v-floors button:hover, .v-tour-btns button:hover { background: rgba(255,255,255,.12); }
+.v-modes button.on, .v-floors button.on, .v-tour-btns button[aria-pressed="true"] { background: #efe6d8; color: #1b1a18; }
+.v-close { width: 44px; height: 44px; border-radius: 50%; background: rgba(20,20,24,.55) !important; backdrop-filter: blur(10px); font-size: 26px !important; line-height: 1; }
+
+.v-floors { position: absolute; left: 14px; top: 76px; flex-direction: column; border-radius: 18px; }
+.v-floors button { text-align: left; }
+
+.v-time { position: absolute; right: 14px; bottom: 54px; width: 230px; padding: 12px 16px 10px; border-radius: 16px;
+  background: rgba(20,20,24,.55); backdrop-filter: blur(10px); pointer-events: auto; }
+.v-time label { display: block; font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: #cfc6b8; margin-bottom: 6px; }
+.v-time input { width: 100%; accent-color: #d8b98a; }
+.v-time-ticks { display: flex; justify-content: space-between; font-size: 11px; color: #bdb4a6; margin-top: 2px; }
+
+.v-tourbar { position: absolute; left: 50%; bottom: 54px; transform: translateX(-50%); display: flex; flex-direction: column; align-items: center; gap: 10px; width: min(560px, 92vw); }
+.v-card { pointer-events: none; text-align: center; padding: 14px 22px; border-radius: 16px; background: rgba(20,20,24,.6); backdrop-filter: blur(10px); width: 100%; }
+.v-card-name { font-family: var(--font-display, Georgia, serif); font-size: 24px; letter-spacing: .01em; }
+.v-card-area { color: #d8b98a; font-size: 15px; margin: 2px 0 6px; letter-spacing: .05em; }
+.v-card-text { font-size: 15px; color: #e8e1d6; }
+.v-tour-btns button[data-t="prev"], .v-tour-btns button[data-t="next"] { font-size: 22px; padding: 6px 16px; }
+
+.v-label { position: absolute; left: 0; top: 0; padding: 8px 14px; border-radius: 12px; background: rgba(250,247,242,.95); color: #1d1c1a;
+  display: flex; flex-direction: column; align-items: center; font-size: 13px; box-shadow: 0 10px 30px rgba(0,0,0,.3); white-space: nowrap; }
+.v-label b { font-size: 15px; font-weight: 600; }
+.v-cross { position: absolute; left: 50%; top: 50%; width: 6px; height: 6px; margin: -3px 0 0 -3px; border-radius: 50%; background: rgba(255,255,255,.85); box-shadow: 0 0 0 1px rgba(0,0,0,.35); }
+.v-aim { position: absolute; left: 50%; top: calc(50% + 16px); transform: translateX(-50%); font-size: 12px; letter-spacing: .12em; text-transform: uppercase; background: rgba(216,185,138,.9); color: #1b1a18; padding: 3px 8px; border-radius: 6px; }
+.v-help { position: absolute; left: 50%; bottom: 54px; transform: translateX(-50%); font-size: 13px; color: #e5ddd0; background: rgba(20,20,24,.5); padding: 8px 14px; border-radius: 999px; backdrop-filter: blur(8px); text-align: center; max-width: 92vw; }
+.v-disclaimer { position: absolute; left: 0; right: 0; bottom: 10px; margin: 0; text-align: center; font-size: 12px; color: rgba(243,239,232,.75); text-shadow: 0 1px 3px rgba(0,0,0,.6); }
+
+.v-joy { position: absolute; left: 22px; bottom: 70px; width: 120px; height: 120px; border-radius: 50%; background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.3); touch-action: none; }
+.v-joy-knob { position: absolute; left: 50%; top: 50%; width: 52px; height: 52px; margin: -26px 0 0 -26px; border-radius: 50%; background: rgba(255,255,255,.75); }
+
+/* екран за вчитување */
+.v-loading { position: absolute; inset: 0; display: grid; place-items: center; background: #15161a; z-index: 5; transition: opacity .5s; }
+.v-loading.done { opacity: 0; pointer-events: none; }
+.v-loading-box { text-align: center; width: min(320px, 80vw); }
+.v-loading-title { font-family: var(--font-display, Georgia, serif); font-size: 22px; margin-bottom: 18px; color: #efe6d8; }
+.v-loading-bar { height: 2px; background: rgba(255,255,255,.15); overflow: hidden; border-radius: 2px; }
+.v-loading-bar i { display: block; height: 100%; width: 0; background: #d8b98a; transition: width .3s; }
+.v-loading-pct { margin-top: 12px; font-size: 13px; letter-spacing: .15em; color: #bdb4a6; }
+
+@media (max-width: 700px) {
+  .v-modes button { padding: 8px 11px; font-size: 13px; }
+  .v-time { left: 14px; right: auto; bottom: auto; top: 70px; width: 180px; padding: 8px 12px; }
+  .v-floors { top: auto; bottom: 54px; flex-direction: row; border-radius: 999px; }
+  .v-card-name { font-size: 20px; }
+}
+
+/* ---------- шетање со стрелки ---------- */
+.v-canvas { cursor: grab; }
+.v-canvas:active { cursor: grabbing; }
+.v-arrows { position: absolute; inset: 0; pointer-events: none; transition: opacity .25s; }
+.v-arrows.off { opacity: 0; }
+.v-arrows.off .v-arrow { pointer-events: none; }
+.v-arrow { position: absolute; left: 0; top: 0; pointer-events: auto; display: flex; flex-direction: column; align-items: center; gap: 4px;
+  background: none; padding: 0; border: 0; color: #fff; cursor: pointer; font: inherit; }
+.v-arrow-chev { width: 46px; height: 46px; border-radius: 50%; background: rgba(250, 246, 238, .9); box-shadow: 0 4px 18px rgba(0,0,0,.35);
+  display: grid; place-items: center; transition: transform .25s, background .2s; }
+.v-arrow-txt { font-size: 13px; letter-spacing: .02em; background: rgba(20,20,24,.62); backdrop-filter: blur(8px); padding: 4px 10px; border-radius: 999px; white-space: nowrap; }
+.v-arrow:hover .v-arrow-chev, .v-arrow:focus-visible .v-arrow-chev { background: #d8b98a; }
+.v-arrow:focus-visible { outline: none; }
+.v-room { position: absolute; top: 18px; left: 50%; transform: translateX(-50%); display: flex; gap: 10px; align-items: baseline;
+  background: rgba(20,20,24,.55); backdrop-filter: blur(10px); padding: 8px 18px; border-radius: 999px; white-space: nowrap; }
+.v-room b { font-family: var(--font-display, Georgia, serif); font-weight: 500; font-size: 18px; }
+.v-room span { color: #d8b98a; font-size: 14px; }
+.v-label .v-enter { pointer-events: auto; margin-top: 6px; padding: 5px 14px; border-radius: 999px; background: #1d1c1a; color: #fff; font-size: 13px; }
+.v-label { pointer-events: auto; }
+/* ефект при преминување: мека винета */
+.v-stage::after { content: ''; position: absolute; inset: 0; pointer-events: none; opacity: 0; transition: opacity .35s;
+  background: radial-gradient(ellipse at center, rgba(0,0,0,0) 45%, rgba(10,10,12,.55) 100%); }
+.v-stage.v-moving::after { opacity: 1; }
+@media (max-width: 700px) { .v-room { top: 150px; } .v-room b { font-size: 16px; } }
+.v-arrow.edge { opacity: .85; }
+.v-arrow.edge .v-arrow-chev { width: 38px; height: 38px; }
+
+.v-arrow-chev svg { display: block; }
+.v-help { top: 112px; bottom: auto; transition: opacity .6s; }
+.v-help.gone { opacity: 0; }
+@media (max-width: 700px) { .v-help { top: 196px; } }
