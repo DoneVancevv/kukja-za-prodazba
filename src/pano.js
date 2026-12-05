@@ -65,13 +65,14 @@ export function openTour({ room = PANO_ROOMS[0], intro = false, onClose, onPlan 
   r.setClearColor(0x000000, 0);
   const scene = new THREE.Scene();
   const cam = new THREE.PerspectiveCamera(75, 1, 0.1, 100);
-  const FOV = () => (innerWidth < innerHeight ? 90 : 72);   // на телефон (исправен) пошироко, за да се гледа повеќе од собата
+  // најодзумиран поглед (со него се влегува во секоја соба); на исправен телефон повеќе, за да се гледа поголем дел од собата
+  const FOV = () => (innerWidth < innerHeight ? 100 : 90);
   const STEP = 3.6;                                          // колку „чекори“ камерата при премин (радиус на сферата = 10)
   let hCov = Math.PI * 2, vCov = Math.PI, yaw = 0, pitch = 0, fov = FOV();
   let auto = true, mesh = null, current = null, busy = false, alive = true, anim = null;
 
   function clamp() {
-    fov = Math.max(35, Math.min(95, fov));
+    fov = Math.max(35, Math.min(FOV(), fov));
     const vh = deg(fov) / 2, hh = Math.atan(Math.tan(vh) * cam.aspect);
     if (mesh && hCov < Math.PI * 2 - 0.01) {
       const off = mesh.rotation.y, ym = Math.max(0, hCov / 2 - hh);
@@ -137,8 +138,10 @@ export function openTour({ room = PANO_ROOMS[0], intro = false, onClose, onPlan 
     scene.add(next);
     label(id);
 
+    const f0 = fov;                                   // при влегување: најодзумирано
     await tween(first ? 1300 : 1150, (t) => {
       const e = ease(t);
+      fov = f0 + (FOV() - f0) * e;
       // новата соба: камерата доаѓа од позади кон нејзиниот центар
       next.position.copy(dir).multiplyScalar(STEP * (1 - e));
       if (!old) next.material.opacity = smooth(0, 0.7, t);
