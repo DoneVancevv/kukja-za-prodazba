@@ -173,7 +173,12 @@
     "prizemje-3",
     "prizemje-6",
     "prizemje-1"
-   ]
+   ],
+   "pano": {
+    "src": "/images/360/kujna.jpg",
+    "coverage": 360,
+    "ai": true
+   }
   },
   "prizemje-6": {
    "name": "Шпајз",

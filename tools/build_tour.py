@@ -57,6 +57,11 @@ LINKS = {
     'banji': ['kat-1'],
 }
 
+# 360° панорами (AI визуелизации од Higgsfield, tools/build_pano.py). coverage = хоризонтални степени.
+PANOS = {
+    'prizemje-5': {'src': '/images/360/kujna.jpg', 'coverage': 360, 'ai': True},
+}
+
 rooms = {f['id']: {r['id']: (r, f) for r in f['rooms']} for f in H['floors']}
 flat = {rid: v for fl in rooms.values() for rid, v in fl.items()}
 out_rooms = {}
@@ -72,6 +77,7 @@ for rid, links in LINKS.items():
                       'day': [url(i['id']) for i in ims if i['time_of_day'] == 'day'],
                       'evening': [url(i['id']) for i in ims if i['time_of_day'] == 'evening'],
                       'links': links}
+    if rid in PANOS: out_rooms[rid]['pano'] = PANOS[rid]
     if rid == 'prizemje-2': out_rooms[rid]['name'] = 'Скали'
     if rid == 'prizemje-1': out_rooms[rid]['name'] = 'Влезен хол'
     if rid == 'kat-1': out_rooms[rid]['name'] = 'Ходник на катот'

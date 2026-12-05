@@ -62,6 +62,7 @@ export function openInterior({ onClose, open3D } = {}) {
           <button class="it-side it-prev" aria-label="${T.prevView}">‹</button>
           <button class="it-side it-next" aria-label="${T.nextView}">›</button>
           <button class="it-zoom" aria-label="${T.fullscreen}">⤢</button>
+          <button class="it-360" title="${T.panoTitle}" hidden><span class="it-360-ring"></span>${T.pano}</button>
           <span class="it-count"></span>
         </div>
         <div class="it-thumbs"></div>
@@ -107,6 +108,7 @@ export function openInterior({ onClose, open3D } = {}) {
     $('.it-thumbs').innerHTML = list.map((p, i) => `<button aria-label="${r.name} ${i + 1}"><img src="${thumb(p)}" alt="" loading="lazy"></button>`).join('');
     el.querySelectorAll('.it-thumbs button').forEach((b, i) => (b.onclick = () => showImage(i)));
     el.querySelectorAll('.it-side').forEach((b) => (b.hidden = list.length < 2));
+    $('.it-360').hidden = !r.pano;
   }
 
   function go(id) {
@@ -131,6 +133,13 @@ export function openInterior({ onClose, open3D } = {}) {
   $('.it-zoom').onclick = () => openLightbox(list.map((p) => ({ src: src(p), caption: TOUR.rooms[room].name })), vi);
   $('.it-close').onclick = close;
   $('[data-a="3d"]').onclick = () => open3D && open3D();
+  // 360° панорама (AI визуелизација), модулот со three.js се вчитува дури на клик
+  $('.it-360').onclick = async () => {
+    const r = TOUR.rooms[room], btn = $('.it-360');
+    if (!r.pano) return;
+    const { openPano } = await import('./pano.js');
+    openPano({ src: src(r.pano.src), title: r.name, coverage: r.pano.coverage, ai: r.pano.ai, onClose: () => btn.focus() });
+  };
 
   // swipe на сликата
   let sx = null;
@@ -138,7 +147,7 @@ export function openInterior({ onClose, open3D } = {}) {
   photo.addEventListener('pointerdown', (e) => { if (e.target.closest('button')) return; sx = e.clientX; });
   photo.addEventListener('pointerup', (e) => { if (sx === null) return; const dx = e.clientX - sx; sx = null; if (Math.abs(dx) > 45) showImage(vi + (dx < 0 ? 1 : -1)); });
   const onKey = (e) => {
-    if (document.querySelector('.v3d, .lb.open')) return;
+    if (document.querySelector('.v3d, .lb.open, .pano')) return;
     if (e.key === 'Escape') close();
     if (e.key === 'ArrowRight') showImage(vi + 1);
     if (e.key === 'ArrowLeft') showImage(vi - 1);

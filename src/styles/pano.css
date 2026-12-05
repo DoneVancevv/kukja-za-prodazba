@@ -1,0 +1,21 @@
+/* 360° панорама на цел екран */
+.pano { position: fixed; inset: 0; z-index: 960; background: #111; color: #fff; font-family: var(--font-body, system-ui, sans-serif); animation: panoIn .3s ease; }
+.pano.closing { animation: panoOut .25s ease forwards; }
+@keyframes panoIn { from { opacity: 0; } }
+@keyframes panoOut { to { opacity: 0; } }
+.pano-c { position: absolute; inset: 0; width: 100%; height: 100%; display: block; cursor: grab; touch-action: none; }
+.pano-c:active { cursor: grabbing; }
+.pano button { font: inherit; color: inherit; cursor: pointer; border: 0; }
+.pano button:focus-visible { outline: 2px solid #d8b98a; outline-offset: 2px; }
+.pano-top { position: absolute; top: 0; left: 0; right: 0; display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 14px 16px;
+  background: linear-gradient(to bottom, rgba(0,0,0,.45), rgba(0,0,0,0)); pointer-events: none; }
+.pano-top > * { pointer-events: auto; }
+.pano-title { font-size: 15px; letter-spacing: .03em; text-shadow: 0 1px 4px rgba(0,0,0,.6); }
+.pano-title strong { font-family: var(--font-display, Georgia, serif); font-weight: 500; font-size: 20px; }
+.pano-close { width: 44px; height: 44px; border-radius: 50%; font-size: 28px; line-height: 1; background: rgba(18,18,20,.6); backdrop-filter: blur(8px); }
+.pano-ai { position: absolute; left: 16px; bottom: 16px; margin: 0; font-size: 12px; letter-spacing: .04em; padding: 6px 12px; border-radius: 999px;
+  background: rgba(18,18,20,.6); backdrop-filter: blur(8px); pointer-events: none; }
+.pano-hint { position: absolute; left: 50%; bottom: 60px; transform: translateX(-50%); margin: 0; font-size: 13px; padding: 8px 16px; border-radius: 999px;
+  background: rgba(18,18,20,.6); backdrop-filter: blur(8px); white-space: nowrap; pointer-events: none; transition: opacity .4s; }
+.pano-hint.gone { opacity: 0; }
+.pano-load { position: absolute; inset: 0; display: grid; place-items: center; font-size: 14px; letter-spacing: .06em; color: rgba(255,255,255,.8); pointer-events: none; }
