@@ -107,7 +107,7 @@ export function initExterior(root, { onEnter }) {
     const hop = () => { if (i === target) return; step(d); setTimeout(hop, 800); };
     hop();
   };
-  door.onclick = () => onEnter();
+  door.onclick = () => { if (!busy) onEnter(); };
   $('.ex-yard').onclick = () => openLightbox([...TOUR.yard.sunset, ...TOUR.yard.night].map((p) => ({ src: src(p), caption: T.yardCaption })), 0);
 
   // влечење / swipe
@@ -123,4 +123,23 @@ export function initExterior(root, { onEnter }) {
   imgs[0].onload = () => { placeDoor(); imgs[0].onload = null; };
   imgs[0].src = src(pick(views[0], time));
   updateUi();
+
+  return {
+    /** „ВЛЕЗИ“: ако не сме на погледот со вратата, прво кон неа; потоа почнува зумот кон вратата
+     *  (Promise се враќа веднаш штом зумот почне, за холот да се претопи врз него). */
+    async zoomToDoor() {
+      const target = views.findIndex((v) => v.entrance);
+      if (i !== target) { show(target, 1); await new Promise((r) => setTimeout(r, 800)); }
+      placeDoor();
+      root.style.setProperty('--ox', door.style.left || '50%');
+      root.style.setProperty('--oy', door.style.top || '60%');
+      root.classList.add('entering');
+    },
+    /** Назад надвор (кога ќе се затвори турата): фасадата се одзумира додека турата бледнее. */
+    reset() {
+      root.classList.remove('entering');
+      setTimeout(placeDoor, 800);
+      root.focus({ preventScroll: true });
+    },
+  };
 }

@@ -95,7 +95,13 @@
     "prizemje-5",
     "prizemje-7",
     "prizemje-2"
-   ]
+   ],
+   "pano": {
+    "src": "/images/360/vlezen-hol.jpg",
+    "coverage": 360,
+    "start": 0.44,
+    "ai": true
+   }
   },
   "prizemje-2": {
    "name": "Скали",
@@ -132,7 +138,13 @@
     "prizemje-1",
     "prizemje-4",
     "prizemje-5"
-   ]
+   ],
+   "pano": {
+    "src": "/images/360/dnevna.jpg",
+    "coverage": 360,
+    "start": 0.25,
+    "ai": true
+   }
   },
   "prizemje-4": {
    "name": "Трпезарија",
@@ -149,7 +161,12 @@
     "prizemje-3",
     "prizemje-5",
     "prizemje-1"
-   ]
+   ],
+   "pano": {
+    "src": "/images/360/trpezarija.jpg",
+    "coverage": 360,
+    "ai": true
+   }
   },
   "prizemje-5": {
    "name": "Кујна",
@@ -206,7 +223,12 @@
    "evening": [],
    "links": [
     "prizemje-1"
-   ]
+   ],
+   "pano": {
+    "src": "/images/360/rabotna-soba.jpg",
+    "coverage": 360,
+    "ai": true
+   }
   },
   "suteren-4": {
    "name": "Соба за забава",

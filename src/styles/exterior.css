@@ -46,3 +46,10 @@
   .ex-time button, .ex-actions button { padding: 9px 12px; font-size: 13px; }
 }
 .ex [hidden] { display: none !important; }
+
+/* фасадата при „ВЛЕЗИ“: зум кон вратата + бледнеење */
+.ex.entering .ex-img.on { transform: scale(2.8); transform-origin: var(--ox, 50%) var(--oy, 60%); transition: transform 1.6s cubic-bezier(.45,0,.25,1); }
+/* назад надвор: фасадата полека се одзумира */
+.ex .ex-img.on { transform-origin: var(--ox, 50%) var(--oy, 60%); }
+.ex.entering .ex-bar, .ex.entering .ex-hint, .ex.entering .ex-door, .ex.entering .ex-shade { opacity: 0; transition: opacity .3s; pointer-events: none; }
+@media (prefers-reduced-motion: reduce) { .ex.entering .ex-img.on { transform: none; } }

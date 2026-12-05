@@ -37,7 +37,7 @@ function planSvg(f, current) {
     <g class="rooms">${rooms}</g><g class="walls">${walls}</g><g class="labels">${labels}</g></svg>`;
 }
 
-export function openInterior({ onClose, open3D } = {}) {
+export function openInterior({ onClose, open3D, open360, start } = {}) {
   const el = document.createElement('div');
   el.className = 'it';
   el.setAttribute('role', 'dialog'); el.setAttribute('aria-modal', 'true'); el.setAttribute('aria-label', T.title);
@@ -134,12 +134,7 @@ export function openInterior({ onClose, open3D } = {}) {
   $('.it-close').onclick = close;
   $('[data-a="3d"]').onclick = () => open3D && open3D();
   // 360° панорама (AI визуелизација), модулот со three.js се вчитува дури на клик
-  $('.it-360').onclick = async () => {
-    const r = TOUR.rooms[room], btn = $('.it-360');
-    if (!r.pano) return;
-    const { openPano } = await import('./pano.js');
-    openPano({ src: src(r.pano.src), title: r.name, coverage: r.pano.coverage, ai: r.pano.ai, onClose: () => btn.focus() });
-  };
+  $('.it-360').onclick = () => { if (TOUR.rooms[room].pano && open360) open360(room); };
 
   // swipe на сликата
   let sx = null;
@@ -160,7 +155,7 @@ export function openInterior({ onClose, open3D } = {}) {
     setTimeout(() => { el.remove(); document.body.style.overflow = ''; onClose && onClose(); }, 300);
   }
 
-  go(TOUR.start_room);
+  go(start && TOUR.rooms[start] ? start : TOUR.start_room);
   $('.it-close').focus();
   return { close, go };
 }

@@ -57,9 +57,14 @@ LINKS = {
     'banji': ['kat-1'],
 }
 
-# 360° панорами (AI визуелизации од Higgsfield, tools/build_pano.py). coverage = хоризонтални степени.
+# 360° панорами (AI визуелизации од Higgsfield, tools/build_pano.py). coverage = хоризонтални степени,
+# start = каде на сликата (0 = лев раб, 1 = десен) гледа камерата на почетокот.
 PANOS = {
+    'prizemje-1': {'src': '/images/360/vlezen-hol.jpg', 'coverage': 360, 'start': 0.44, 'ai': True},
     'prizemje-5': {'src': '/images/360/kujna.jpg', 'coverage': 360, 'ai': True},
+    'prizemje-3': {'src': '/images/360/dnevna.jpg', 'coverage': 360, 'start': 0.25, 'ai': True},
+    'prizemje-4': {'src': '/images/360/trpezarija.jpg', 'coverage': 360, 'ai': True},
+    'prizemje-7': {'src': '/images/360/rabotna-soba.jpg', 'coverage': 360, 'ai': True},
 }
 
 rooms = {f['id']: {r['id']: (r, f) for r in f['rooms']} for f in H['floors']}
